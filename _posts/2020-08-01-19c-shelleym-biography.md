@@ -1,6 +1,6 @@
 ---
 title: "Mary Wollstonecraft Shelley (1797-1851)"
-description: "Professor Carolyn Oulton explores the life of feminist writer Sarah Grand (born Frances Clarke) especially her time in Kent."
+description: "Simone Blandford explores the life of Mary Wollstonecraft Shelley especially her time in Kent."
 author: Simone Blandford
 date: 2020-08-01
 categories: [ 19c ]
