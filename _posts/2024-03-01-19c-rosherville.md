@@ -4,7 +4,7 @@ description: "Rosherville Gardens in a Northfleet chalk pit drew mass Victorian 
 author: Hayley Smith
 date: 2024-03-01
 categories: [ 19c ]
-tags: [ Culture & society, Towns & cities, Travel & mobility, Texts & genres, Heritage & memory ]
+tags: [ Culture & society, Towns & cities, Travel & mobility, Texts & genres, Gardens ]
 image: https://upload.wikimedia.org/wikipedia/commons/5/5b/Rosherville_Gardens%2C_Kent.jpg
 permalink: /19c/19c-rosherville/
 published: true
