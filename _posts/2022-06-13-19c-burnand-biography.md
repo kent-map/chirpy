@@ -5,9 +5,9 @@ author: Professor Carolyn Oulton
 date: 2022-06-13
 categories: [ 19c ]
 tags: [ Authors, Texts & genres, Towns & cities ]
-image: https://upload.wikimedia.org/wikipedia/commons/6/69/An_illustrated_and_descriptive_guide_to_the_great_railways_of_England_and_their_connections_with_the_Continent_%281885%29_%2814573960910%29.jpg
+image: https://upload.wikimedia.org/wikipedia/commons/7/76/Unknown_artist_-_Ramsgate_Lighthouse%2C_Kent_-_R295_-_Ramsgate_Library.jpg
 permalink: /19c/19c-burnand-biography/
-published: false
+published: true
 toc: false  
 ---
 
