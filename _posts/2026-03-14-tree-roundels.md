@@ -4,7 +4,7 @@ description: "Tree roundels of stately oaks grace the landscape south of Canterb
 author: Dr Michelle Crowther
 date: 2026-03-14
 categories: [ landscape ]
-tags: [ Countryside & farming ]
+tags: [ Countryside & farming, Gardens ]
 image: https://upload.wikimedia.org/wikipedia/commons/1/1d/Tree_roundels_and_blossom.jpg
 permalink: /landscape/tree-roundels/
 published: true
