@@ -11,7 +11,7 @@ published: false
 toc: false  
 ---
 
-Sir Francis Cowley Burnand (knighted in 1902) is best known as the editor of _Punch_ from 1880-1906, serialising the [Grossmiths]({{ site.baseurl }}/19c/grossmith-biography) ’ runaway success _Diary of a Nobody_ in 1888. In 1897 he and _Punch_ artist Phil May adopted the Dickensian personae ‘T’other Guv’nor’ and ‘T’otherst Guv’nor’ for their collaboration on the comic but informative _Z.Z.G., or Zig Zag Guide round and about the bold and beautiful Kentish coast…_. Despite _Punch_’s habitual disdain of _Three Men in a Boat_ and its lower middle class author, May himself also worked with Jerome K. [Jerome]({{ site.baseurl }}/19c/jerome-biography)  (who as editor of _The Idler_ complained bitterly of the illustrator’s shoddy attitude to deadlines).
+Sir Francis Cowley Burnand (knighted in 1902) is best known as the editor of _Punch_ from 1880-1906, serialising the [Grossmiths]({{ site.baseurl }}/19c/grossmith-biography) ’ runaway success _Diary of a Nobody_ in 1888. He was also a member of the 'Boz Club' inaugurated after the death of [Dickens]({{ site.baseurl }}/dickens/dickens-biography). In 1897 he and _Punch_ artist Phil May adopted the Dickensian personae ‘T’other Guv’nor’ and ‘T’otherst Guv’nor’ for their collaboration on the comic but informative _Z.Z.G., or Zig Zag Guide round and about the bold and beautiful Kentish coast…_. Despite _Punch_’s habitual disdain of _Three Men in a Boat_ and its lower middle class author, May himself also worked with Jerome K. [Jerome]({{ site.baseurl }}/19c/jerome-biography)  (who as editor of _The Idler_ complained bitterly of the illustrator’s shoddy attitude to deadlines).
 
 {% include embed/image.html src="wc:Portrait of Sir Francis Cowley Burnand (Frank C. Burnand) - DPLA - 4d57be53414f636e8cd7dfdbaf8ef5f2.jpg" aspect="1.568" caption="CC BY 4.0" %}
 
@@ -20,4 +20,8 @@ In the _Z.Z.G._ Burnand includes a number of knowing jokes about [Ramsgate]({{ s
 {% include embed/image.html src="wc:The grave of Sir Francis Cowley Burnand.jpg" aspect="1.568" caption="CC BY 4.0" %}
 
 ### Bibliography
-
+Stedman, ‘Burnand, Sir Francis Cowley (1836-1917). _Dictionary of National Biography_   
+‘Births’. _The Standard_. 25 April 1885. GALE|DX1900562963.    
+'In Pickwick Land'. 15 June 1901. _Illustrated Mail_. Thomas Kitton Scrapbooks vol 4. Dickens Museum, London.   
+Mr F. C. Burnand.’ _Bury and Norwich Post_. 6 February 1883. GALE.    
+‘Mr F. C. Burnand in praise of Ramsgate as a winter resort’. _Penny Illustrated Paper_. 15 December 1888. p379. GALE.   
