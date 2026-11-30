@@ -11,13 +11,12 @@ published: true
 toc: false  
 ---
 
-
 ‘Where’s [Ramsgate](Q736439)/ Where I’ve often seen   
 Both S-MB-RNE and DU M-R-ER,   
 When I have gone by 3.15   
 Granville Express, Victorier’_[^ref1]    
 Punch, 1888
-
+<br><br>
 Edward Linley Sambourne, cartoonist, began his career as a marine draughtsman at Messrs Penn and Sons of [Greenwich](Q693450). In 1867 he sent a few of his drawings to Mark Lemon, the editor of _Punch_ who encouraged him to take art lessons; he joined the magazine in 1871. Sambourne was a talented artist, creating satirical portraits of some of the leading figures of the day, including [Charles Darwin]({{ site.baseurl }}/19c/19c-darwin-biography).
 
 {% include embed/image.html src="wc:Edward_Linley_Sambourne%2C_self_portrait_1891.png" aspect="0.884" caption="Edward Linley Sambourne" %}
@@ -35,13 +34,7 @@ Although primarily living in London, Edward and Marion spent their summer holida
 {% include embed/map.html center="Q5220240" zoom="11" markers="Q5220240" allmaps="9537d136c6cd0dac~Kent Railway Map" %}
 
 The Sambournes moved in artistic and literary circles. In 1884 Edward met [Henry James]({{ site.baseurl }}/19c/19c-jamesh-hever-castle) at a dinner party[^ref5]  and in 1908 he attended the [Dover](Q179224) Pageant on County Day along with Sir [Francis Burnand]({{ site.baseurl }}/19c/19c-burnand-biography) and Rudyard Kipling.[^ref6] At another dinner party, Oscar Wilde managed to spill claret all over Marion's dress.[^ref7]
-
-{% include embed/image.html src="wc:Oscar_Wilde_portrait_by_Napoleon_Sarony_-_albumen.jpg" aspect="0.602" caption="Oscar Wilde" %}
-
-{% include embed/image.html src="wc:Punch_-_Oscar_Wilde.svg.png" aspect="0.593" caption="Oscar Wilde" %}
-
-{% include embed/map.html center="Q4690189" zoom="12" markers="Q4690189" allmaps="9537d136c6cd0dac~Kent Railway Map" %}
-
+<br><br>
 To create his black and white cartoons, Sambourne purchased studio portraits and collected cuttings of subjects from which he drew inspiration. In 1883 he began taking his own photographs, inviting models to his house whilst his wife was away.[^ref8]   He often used a small camera to take surreptitious shots of women and girls. In March 1906, he took the train to Ramsgate where he was met by Sir Francis and Lady [Burnand]({{ site.baseurl }}/19c/19c-burnand-biography). He walked to the Granville Hotel, but was 'very much winded in climbing up steps.'[^ref9]  They had an ‘indifferent lunch’ at Cliftonville and a ‘poor dinner’ followed by a 'lovely walk rounds the sands by [Margate](Q618045).'[^ref10]  He records taking a dozen shots of a fair-haired girl at Ramsgate and three dozen on the sands. The next day he took a dozen shots on the pier and records that he 'just missed a ladies’ school going down steps', revealing his somewhat unnerving obsession with young women.[^ref11]  
 
 {% include embed/image.html src="wc:Edward_Linley_Sambourne_modelling_10_Jan_1895.jpg" aspect="0.692" caption="Self portrait of Linley Sambourne modelling for a Punch cartoon Quite English, You Know! published Vol 108, Jan 19, 1895, pg 26." %}
