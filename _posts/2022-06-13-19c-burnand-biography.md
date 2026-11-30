@@ -1,5 +1,5 @@
 ---
-title: "Francis Burnand"
+title: "Sir Francis Burnand"
 description: "Francis Burnand, editor of Punch Magazine."
 author: Professor Carolyn Oulton
 date: 2022-06-13
@@ -11,13 +11,13 @@ published: false
 toc: false  
 ---
 
-Sir Francis Cowley Burnand (knighted in 1902) is best known as the editor of _Punch_ from 1880-1906, serialising the [Grossmiths](19c-grossmith-biography)’ runaway success _Diary of a Nobody_ in 1888. In 1897 he and _Punch_ artist Phil May adopted the Dickensian personae ‘T’other Guv’nor’ and ‘T’otherst Guv’nor’ for their collaboration on the comic but informative _Z.Z.G., or Zig Zag Guide round and about the bold and beautiful Kentish coast…_. Despite _Punch_’s habitual disdain of _Three Men in a Boat_ and its lower middle class author, May himself also worked with Jerome K. [Jerome](19c-jerome-biography) (who as editor of _The Idler_ complained bitterly of the illustrator’s shoddy attitude to deadlines).
+Sir Francis Cowley Burnand (knighted in 1902) is best known as the editor of _Punch_ from 1880-1906, serialising the [Grossmiths]({{ site.baseurl }}/19c/grossmith-biography) ’ runaway success _Diary of a Nobody_ in 1888. In 1897 he and _Punch_ artist Phil May adopted the Dickensian personae ‘T’other Guv’nor’ and ‘T’otherst Guv’nor’ for their collaboration on the comic but informative _Z.Z.G., or Zig Zag Guide round and about the bold and beautiful Kentish coast…_. Despite _Punch_’s habitual disdain of _Three Men in a Boat_ and its lower middle class author, May himself also worked with Jerome K. [Jerome]({{ site.baseurl }}/19c/jerome-biography)  (who as editor of _The Idler_ complained bitterly of the illustrator’s shoddy attitude to deadlines).
 
-{% include embed/image.html src="wc:A_group_of_cats_engaged_in_a_cycle-race_in_Hyde_Park%2C_London_Wellcome_V0023074.jpg" aspect="1.568" caption="CC BY 4.0" %}
+{% include embed/image.html src="wc:Portrait of Sir Francis Cowley Burnand (Frank C. Burnand) - DPLA - 4d57be53414f636e8cd7dfdbaf8ef5f2.jpg" aspect="1.568" caption="CC BY 4.0" %}
 
-In the _Z.Z.G._ Burnand includes a number of knowing jokes about [Ramsgate](/dickens/19c-ramsgate) as well as [Margate](/dickens/19c-margate), [Broadstairs](/dickens/19c-broadstairs) and [Sandwich] as if from the standpoint of an itinerant tourist. In fact by 1883 he had ‘made his house at Ramsgate’, travelling to London once or twice a week. The 1887 Street Directory locates a Frederick Charles Burnand at 18 Royal Crescent (where Burnand died in 1917); the 1911 census shows that while Francis’s fifth son Philip was born in Middlesex (now part of London) in 1869, his fourth daughter Mary was born in Ramsgate in 1875.  Burnand died of bronchitis on 21 April 1917, and is buried in the cemetery attached to St Augustine's Abbey church in [Ramsgate](/dickens/19c-ramsgate).
+In the _Z.Z.G._ Burnand includes a number of knowing jokes about [Ramsgate]({{ site.baseurl }}/19c/19c-ramsgate)  as well as [Margate](({{ site.baseurl }}/19c/19c-margate/) , [Broadstairs](/dickens/dickens-broadstairs) and [Sandwich] as if from the standpoint of an itinerant tourist. In fact by 1883 he had ‘made his house at Ramsgate’, travelling to London once or twice a week. The 1887 Street Directory locates a Frederick Charles Burnand at 18 Royal Crescent (where Burnand died in 1917); the 1911 census shows that while Francis’s fifth son Philip was born in Middlesex (now part of London) in 1869, his fourth daughter Mary was born in Ramsgate in 1875.  Burnand died of bronchitis on 21 April 1917, and is buried in the cemetery attached to St Augustine's Abbey church in [Ramsgate]({{ site.baseurl }}/19c/19c-ramsgate) .
 
-{% include embed/image.html src="wc:A_group_of_cats_engaged_in_a_cycle-race_in_Hyde_Park%2C_London_Wellcome_V0023074.jpg" aspect="1.568" caption="CC BY 4.0" %}
+{% include embed/image.html src="wc:The grave of Sir Francis Cowley Burnand.jpg" aspect="1.568" caption="CC BY 4.0" %}
 
 ### Bibliography
 
