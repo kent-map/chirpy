@@ -37,3 +37,7 @@ The High Class concert opened with “La Marseillaise” and was followed by mus
 •	The Whistle of Sandy McGraw by Robert Ser 
 
 You can listen to a play list of the music here.
+
+### References
+
+_Dover Express_ - Friday 12 April 1918.
