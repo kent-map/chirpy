@@ -1,6 +1,6 @@
 ---
 title: "E.M. Forster"
-description: "E.M. Forster’s formative years in Kent link Tonbridge School, North Downs visits at Trottiscliffe, and a Weald caravanning holiday to his developing classical sensibility and imaginative geography. Specific places and friendships, including Sydney Waterlow and the Countess von Arnim’s circle, fed into The Longest Journey and sharpened his later reflections on English myth-making in Howards End."
+description: "E.M. Forster’s formative years were spent in Kent at Tonbridge School. Later he visited Trottiscliffe, and enjoyed a Weald caravanning holiday with Elizabeth Von Arnim"
 author: Diana Hirst
 date: 2021-01-01
 categories: [ 20c ]
@@ -11,19 +11,23 @@ published: true
 toc: false  
 ---
 
-In 1893 E.M. Forster and his mother moved to Tonbridge  where they rented ‘Dryhurst’ in Dry Hill Park Road so that Forster might attend Tonbridge School as a day boy.[^ref1] Forster was unhappy here, although it is to Tonbridge that he owes the deep love of the classics on which he draws for many of his short stories and his two ‘English’ novels. He would base Sawston School, where Rickie Elliot teaches in _The Longest Journey_, on his Tonbridge experience.[^ref2]
+In 1893 E.M. Forster and his mother moved to Tonbridge  where they rented ‘Dryhurst’ in Dry Hill Park Road so that Forster might attend Tonbridge School as a day boy.[^ref1] Forster was unhappy here, although it is to Tonbridge that he owes the deep love of the classics on which he draws for many of his short stories and his two ‘English’ novels.
+<br><br>
+He would base Sawston School, where Rickie Elliot teaches in _The Longest Journey_, on his Tonbridge experience.[^ref2]
 
 {% include embed/image.html src="wc:Tonbridge_School%2C_from_the_cricket_field.jpg" aspect="1.519" caption="Tonbridge School, 1903" %}
 
 {% include embed/map.html center="Q936183" zoom="13" markers="Q936183" allmaps="d549f0ddbeca485f~OS Kent 1899" %}
 
 A few years later, through the Bloomsbury set, Forster met Sydney Waterlow.[^ref3] Waterlow’s family lived at Trosley Towers at Trottiscliffe on the chalk escarpment of the North Downs, with views over the Weald. [Chalk topography]({{ site.baseurl }}/landscape/kentish-chalk) plays an important role in Forster’s work, and he would have enjoyed his visits here, quite apart from his friendship with Sydney. Waterlow’s aunt was the [Countess von Arnim]({{ site.baseurl }}/20c/20c-vonarnim-biography), the novelist then known as ‘Elizabeth of the German Garden’, and it was through Waterlow that Forster was offered the post of tutor to her daughters at Nassenheide in Pomerania, which he took up for the summer months of 1905.
-
-{% include embed/image.html src="wc:North_Downs_at_Trottiscliffe.jpg" aspect="1.333" caption="Trottiscliffe" %}
+<br><br>
+In August 1907, just after the publication of _The Longest Journey_, Forster joined [von Arnim]({{ site.baseurl }}/20c/20c-vonarnim-biography) and others of her former tutors, including [Hugh Walpole]({{ site.baseurl }}/19c/19c-walpole-biography), on the caravanning journey through the Weald during what was one of the wettest Augusts on record. 
 
 {% include embed/map.html center="Q1920945" zoom="13" markers="Q1920945" allmaps="d549f0ddbeca485f~OS Kent 1899" %}
 
-In August 1907, just after the publication of _The Longest Journey_, Forster joined [von Arnim]({{ site.baseurl }}/20c/20c-vonarnim-biography) and others of her former tutors, including [Hugh Walpole]({{ site.baseurl }}/19c/19c-walpole-biography), on the caravanning journey through the Weald during what was one of the wettest Augusts on record. [Von Arnim]({{ site.baseurl }}/20c/20c-vonarnim-biography) would immortalise the holiday in her 1909 novel _The Caravaners_, though it is not evident which, if any, of the young men is based on Forster.[^ref4] Forster joined the party in a field at Great Chart but left before the end, travelling from Borough Green station back to London. He found the city ‘hummed strangely’ for, in a rare moment of sunshine, he had ‘heard a new song’ in the Kent countryside which he recorded in this poem.   
+{% include embed/image.html src="wc:North_Downs_at_Trottiscliffe.jpg" aspect="1.333" caption="Trottiscliffe" %}
+
+[Von Arnim]({{ site.baseurl }}/20c/20c-vonarnim-biography) would immortalise the holiday in her 1909 novel _The Caravaners_, though it is not evident which, if any, of the young men is based on Forster.[^ref4] Forster joined the party in a field at Great Chart but left before the end, travelling from Borough Green station back to London. He found the city ‘hummed strangely’ for, in a rare moment of sunshine, he had ‘heard a new song’ in the Kent countryside which he recorded in this poem.   
 
 'Ten shadows flecked the sunlit road,   
 Ten shadows passed, yet we remain   
@@ -33,9 +37,9 @@ Gods of the country! Still in Kent
 The music of that pipe rings plain   
 Through places where ten shadows went;   
 The shadows passed; but we remain.'[^ref5]
-
+<br><br>
 However, two years later, in _Howards End_, Forster would ask ‘Why has not England a great mythology? . . . Deep and true as the native imagination can be, it seems to have failed here.’[^ref6]
-
+<br><br>
 Alas, our Kentish gods had failed to dominate the classical ones!
 
 {% include embed/image.html src="wc:Cricket_pitch%2C_Great_Chart_-_geograph.org.uk_-_2479477.jpg" aspect="1.488" caption="Cricket pitch, Great Chart" %}
