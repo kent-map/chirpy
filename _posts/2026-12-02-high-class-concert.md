@@ -9,8 +9,6 @@ published: false
 featured: false
 media_subpath: /assets/img
 image: https://upload.wikimedia.org/wikipedia/commons/5/57/Townhall_Dover_02.jpg
-  path: 
-  alt: 
 ---
 
 On Wednesday 10th April 1918, a high-class concert under the patronage of the Mayor and Mayoress, Edwin and Mrs Farley; Vice Admiral Keyes; and Brigadier General Bickford took place in the Dover Town Hall to raise money for the Dover Prisoners of War and the French Red Cross Funds.
