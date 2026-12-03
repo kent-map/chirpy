@@ -21,9 +21,9 @@ Vice Admiral Keyes was Commander of the Dover Patrol which protected the Channel
 
 {% include embed/image.html src="wc:Townhall Dover 02.jpg" aspect="0.775" caption="Zeebrugge Bell" %}
 
-Brigadier-General Bickford who commanded the Dover Garrison retired whilst Dover was preparing for the Zeebrugge Raid. His successor, Major General Hickie recommended that the town evacuate after the raid fearing reprisals, however, the Mayor refused, focussing instead on an appeal to raise money for the widows and children of the men lost in the raid.  
+Brigadier-General Bickford who commanded the Dover Garrison retired whilst Dover was preparing for the Zeebrugge Raid. His successor, Major General Hickie recommended that the town evacuate after the raid fearing reprisals, however, the Mayor refused, focussing instead on an appeal to raise money for the widows and children of the men lost in the raid. 
 <br><br>
-The High Class concert opened with “La Marseillaise” and was followed by music and recitations.  These were popular pieces of the day such as 'The Bohemian Girl', 'It’s Only a Tiny Garden' and 'Roses of Picardy'. You can listen to a play list of the music here.
+The High Class concert opened with “La Marseillaise” and was followed by music and recitations.  These were popular pieces of the day such as 'The Bohemian Girl', 'It’s Only a Tiny Garden' and 'Roses of Picardy'. You can listen to a play list of the music [here].
 
 ### References
 
