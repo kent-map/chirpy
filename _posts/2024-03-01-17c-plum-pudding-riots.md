@@ -8,6 +8,7 @@ tags: [ Conflict & war, Towns & cities, Politics & reform ]
 image: https://raw.githubusercontent.com/kent-map/images/main/banners/17c.jpg
 permalink: /17c/17c-plum-pudding-riots/
 published: true
+featured: true
 toc: false  
 ---
 
