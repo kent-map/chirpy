@@ -72,12 +72,12 @@
       {%- assign title = post.title | strip -%}
       {%- assign alt = post.hero_alt | default: post.hero_caption | default: title -%}
       {%- assign n = forloop.index | plus: 1 %}
-    <figure class="hero-slide" role="group" aria-roledescription="slide" aria-label="{{ n }} of {{ total }}" aria-hidden="true">
+    <figure class="hero-slide" role="group" aria-roledescription="slide" aria-label="{{ n }} of {{ total }}">
       <img
            data-src="{{ url }}" alt="{{ alt | escape }}" width="1600" height="900" decoding="async"
            {%- if post.hero_position %} style="object-position: {{ post.hero_position | escape }}"{% endif %}>
       <figcaption class="hero-caption">
-        <a class="hero-caption-title" href="{{ post.url | relative_url }}" tabindex="-1">{{ title | escape }}</a>
+        <a class="hero-caption-title" href="{{ post.url | relative_url }}">{{ title | escape }}</a>
         {%- if post.hero_caption or post.hero_credit %}
         <span class="hero-caption-detail">
           {{- post.hero_caption | escape -}}
@@ -92,9 +92,9 @@
 
   {%- if total > 1 %}
   <div class="hero-controls" hidden>
-    <button type="button" class="hero-prev" aria-label="Previous image"><span aria-hidden="true">‹</span></button>
-    <button type="button" class="hero-toggle" aria-label="Pause slideshow"><span aria-hidden="true">❚❚</span></button>
-    <button type="button" class="hero-next" aria-label="Next image"><span aria-hidden="true">›</span></button>
+    <button type="button" class="hero-prev" aria-label="Previous image"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+    <button type="button" class="hero-toggle" aria-label="Pause slideshow"><i class="fas fa-pause" aria-hidden="true"></i></button>
+    <button type="button" class="hero-next" aria-label="Next image"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
     <div class="hero-dots">
       {%- for i in (1..total) %}
       <button type="button" class="hero-dot{% if i == 1 %} is-active{% endif %}" aria-label="Show image {{ i }} of {{ total }}"{% if i == 1 %} aria-current="true"{% endif %}></button>

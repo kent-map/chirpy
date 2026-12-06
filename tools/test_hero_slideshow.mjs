@@ -55,6 +55,12 @@ test('the map credit names the collection and licence', () => {
   assert.ok(slides[0].includes(MAP_CREDIT));
 });
 
+test('without the script, only the map shows and controls are hidden', () => {
+  assert.match(section, /<div class="hero-controls" hidden>/);
+  assert.equal(slides.filter((s) => s.startsWith('<figure class="hero-slide is-active"')).length, 1);
+  assert.ok(slides[0].startsWith('<figure class="hero-slide is-active"'));
+});
+
 test('the old banner is gone', () => {
   assert.ok(!html.includes('hero.jpg'));
 });
