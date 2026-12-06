@@ -17,7 +17,7 @@ toc: false
 
 {% include embed/map.html center="Q1506093" zoom="11" markers="Q1506093" allmaps="e401b16b2669a50d~OS SE 1903" %}
 
-‘Horton’ a thinly veiled New Romney is the setting for Bithia Mary Croker’s 1898 novel _Miss Balmaine’s Past_. Bithia Croker (c.1848-1920), a successful novelist, was born in Ireland and known mainly for her army stories set in India. She moved to [Sandgate]({{ site.baseurl }}/placesqz/sandgate-overview) with her husband, a retired lieutenant colonel in 1897 and lived at 10 Radnor Cliff, until at least 1911.[^ref1] It was there that she gained inspiration for her novel.
+‘Horton’ a thinly veiled New Romney is the setting for Bithia Mary Croker’s 1898 novel _Miss Balmaine’s Past_. Bithia Croker (c.1848-1920), a successful novelist, was born in Ireland and known mainly for her army stories set in India. She moved to [Sandgate]({{ site.baseurl }}/placesrz/sandgate-overview/) with her husband, a retired lieutenant colonel in 1897 and lived at 10 Radnor Cliff, until at least 1911.[^ref1] It was there that she gained inspiration for her novel.
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/5454fc2e-1081-496d-b102-fed7f892e003.jpg" aspect="1.333" caption="Blue Plaque, 10 Radnor Cliff" attribution="Martin Crowther" %}
 

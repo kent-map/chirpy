@@ -30,7 +30,7 @@ Of the towns and villages, George Winterbourne, the eponymous Hero, likes ‘Ham
 
 {% include embed/image.html src="wc:Barfrestone_church%2C_the_south_doorway_-_geograph.org.uk_-_2166522.jpg" aspect="1.333" caption="Barfrestone Church the South Doorway" %}
 
-He and his companion take lunch at a pub he thought was called ‘The Oak’. This must have been ‘The Yew Tree’ which was still a pub in the twenty-first century, only closing in 2010. And Aldington rejoices in the fact that that as a child he had glimpses of an England which had changed little since Shakespeare or [Chaucer]({{ site.baseurl }}/medieval/14c-chaucer), whose lanes were white instead of black with tarmac, and before smithies ‘ringing with the clink of hammers on anvils and full of the acrid smell of burning hoofs’ were replaced by garages with petrol pumps.
+He and his companion take lunch at a pub he thought was called ‘The Oak’. This must have been ‘The Yew Tree’ which was still a pub in the twenty-first century, only closing in 2010. And Aldington rejoices in the fact that that as a child he had glimpses of an England which had changed little since Shakespeare or [Chaucer]({{ site.baseurl }}/14c/14c-chaucer/), whose lanes were white instead of black with tarmac, and before smithies ‘ringing with the clink of hammers on anvils and full of the acrid smell of burning hoofs’ were replaced by garages with petrol pumps.
 
 {% include embed/image.html src="wc:The_Yew_Tree_at_Barfrestone._-_geograph.org.uk_-_315234.jpg" aspect="1.333" caption="The Yew Tree at Barfrestone" %}
 
@@ -65,7 +65,7 @@ Ed. Monroe, Harriet. _Poetry, A Magazine of Verse_, Chicago, March 1913 et seq.
 
 ### References
 
-[^ref1]: Crowther, Michelle. [May Aldington](https://www.kent-maps.online/19c/19c-aldington-biography/)
+[^ref1]: Crowther, Michelle. [May Aldington](/19c/19c-aldington-biography/)
 [^ref2]: This passage was almost certainly one in Wilde’s The Critic as Artist.
 [^ref3]: Copp, p.18
 

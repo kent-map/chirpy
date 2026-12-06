@@ -20,7 +20,7 @@ Maxwell’s description of the giant paper pulp stacks at Sittingbourne Papermil
 
 {% include embed/map.html center="Q587299" zoom="11" markers="Q587299" allmaps="121dee41dae035be~Bartholomew Kent 1919" %}
 
-Paul Tritton claims that Maxwell ‘did more than any other to inspire his and subsequent generations to explore the [Kentish landscape]({{ site.baseurl }}/landscape), and view familiar places in a new light.’ His praise is fully justified, but Maxwell is now far less well-known than he deserves, and his vision of landscape is yet to be fully appreciated. Tritton noted that Maxwell saw form and beauty in the ‘commonplace’ and what others would regard as ‘eyesores’. Sadly, most people will still regard as carbuncles the quarries, industries and sites of dereliction that Maxwell eulogised and lovingly illustrated alongside the quaint and the picturesque.
+Paul Tritton claims that Maxwell ‘did more than any other to inspire his and subsequent generations to explore the [Kentish landscape]({{ site.baseurl }}/categories/landscape/), and view familiar places in a new light.’ His praise is fully justified, but Maxwell is now far less well-known than he deserves, and his vision of landscape is yet to be fully appreciated. Tritton noted that Maxwell saw form and beauty in the ‘commonplace’ and what others would regard as ‘eyesores’. Sadly, most people will still regard as carbuncles the quarries, industries and sites of dereliction that Maxwell eulogised and lovingly illustrated alongside the quaint and the picturesque.
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/ced608e6-1e5f-48a9-b58c-0f2eda22bead.jpg" aspect="1.227" caption="Unknown Kent, 1921" %}
 

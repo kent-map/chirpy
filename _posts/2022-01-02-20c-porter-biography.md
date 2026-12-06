@@ -49,7 +49,7 @@ This article was published: 2 January 2022.
 
 ### References
 
-[^ref1]:  "Obituaries." Times, 22 Jan. 1941, p. 7. [_The Times Digital Archive_,](link.gale.com/apps/doc/CS119355446/GDCS?u=ccc_uni&sid=bookmark-GDCS&xid=07417704). Accessed 2 Oct. 2021.
+[^ref1]:  "Obituaries." Times, 22 Jan. 1941, p. 7. [_The Times Digital Archive_,](https://link.gale.com/apps/doc/CS119355446/GDCS?u=ccc_uni&sid=bookmark-GDCS&xid=07417704). Accessed 2 Oct. 2021.
 [^ref2]: The Porters of Moyle Tower: Architecture, Hieroglyphics and Marilyn Monroe, _Writing Hythe History_ (wordpress.com) 
 [^ref3]: -The Persistent Scribblers Society_ Canterbury Cathedral Archives.CCA-CC-W/28/6/6.  
 [^ref4]: _Phantasms of the Living_.Vol 1, p.10. 
@@ -68,5 +68,5 @@ This article was published: 2 January 2022.
 [^ref17]:  The Griffith institute. [_Topographical Bibliography (Porter & Moss)_](http://www.griffith.ox.ac.uk/topbib.HTML)   
 [^ref18]:  Lesko, Barbara S. [_Bertha Porter (1852-1941) and Rosalind Moss (1890-1990)_](https://www.brown.edu/Research/Breaking_Ground/bios/Moss_Rosalind.pdf)   
 [^ref19]: List of Passengers per P.S. Rameses, 21 Jan 1890 - 29 Nov 1892, © Permission granted by Thomas Cook Archives - AM Explorer.
-[^ref20]:  "Obituaries." Times, 22 Jan. 1941, p. 7. [_The Times Digital Archive_,](link.gale.com/apps/doc/CS119355446/GDCS?u=ccc_uni&sid=bookmark-GDCS&xid=07417704). Accessed 2 Oct. 2021.
+[^ref20]:  "Obituaries." Times, 22 Jan. 1941, p. 7. [_The Times Digital Archive_,](https://link.gale.com/apps/doc/CS119355446/GDCS?u=ccc_uni&sid=bookmark-GDCS&xid=07417704). Accessed 2 Oct. 2021.
 

@@ -57,7 +57,7 @@ A pond quietly rests, surrounded by domestic relics. Another gem in Wateringbury
 As you get to the end of <span data-mouseover-image-zoomto="950,573,1283,859">Love Lane</span> and continue past the place where it meets with <span data-mouseover-image-zoomto="1173,741,642,430">Mill Lane</span>, you will find a footpath leading off into the country.
 
 **The Thatched house**   
-At the end of Mill Lane is an intriguing building which looks like as if it belonged on a white sandy beach. The Thatched House, previously known as ‘The Swiss Cottage’, was inspired by a Swiss chalet and one of Mattias Prime Lucas’ contributions to the Village. On the gate post you will see a blue plaque depicting the name Lady Lena Campbell Login. Scottish by birth, Lena went to visit her brother who was serving in India. Year? There she met and married a Dr. John Login. John would become the guardian of the child ruler of the Sikhs in Punjab. The last maharaja, 10-year-old Duleep Singh. Lena assisted in the care of Duleep and became one of his tutors. Duleep had in his possession a diamond. A coveted diamond with a bloody history. The Koh-I-Noor, this relic had a story of its own. It had changed hands between some powerful rulers and was seen as a symbol of the highest status. Somehow, it ended up in the hands of [Queen Victoria](19c/19c-victoria-biography), to whom was presented it personally by Duleep. It is a controversial topic and there are rumours that 10-year-old Duleep was forced to give up his diamond by a bullying Britain. The Koh – i – Noor diamond is now a part of the crown jewels.   
+At the end of Mill Lane is an intriguing building which looks like as if it belonged on a white sandy beach. The Thatched House, previously known as ‘The Swiss Cottage’, was inspired by a Swiss chalet and one of Mattias Prime Lucas’ contributions to the Village. On the gate post you will see a blue plaque depicting the name Lady Lena Campbell Login. Scottish by birth, Lena went to visit her brother who was serving in India. Year? There she met and married a Dr. John Login. John would become the guardian of the child ruler of the Sikhs in Punjab. The last maharaja, 10-year-old Duleep Singh. Lena assisted in the care of Duleep and became one of his tutors. Duleep had in his possession a diamond. A coveted diamond with a bloody history. The Koh-I-Noor, this relic had a story of its own. It had changed hands between some powerful rulers and was seen as a symbol of the highest status. Somehow, it ended up in the hands of [Queen Victoria](/19c/19c-victoria-biography/), to whom was presented it personally by Duleep. It is a controversial topic and there are rumours that 10-year-old Duleep was forced to give up his diamond by a bullying Britain. The Koh – i – Noor diamond is now a part of the crown jewels.   
 
 Lena, having been very close to the action, wrote a book about what she had witnessed and experienced surrounding Duleep and the koh-i- noor diamond while living in the Thatched House in around 1900. A book aptly titled ‘Sir John Login and Duleep Singh.’
 
@@ -91,18 +91,18 @@ Gillham.J, [Wateringbury Remembered](https://wateringbury.blogspot.com/search?q=
 
 [William Rutter Dawes (1799 – 1868)](http://mikeoates.org/astro-history/dawes.htm).   
 
-“National Archives”, [Sea Fencibles Pay list](discovery.nationalarchives.gov.uk/details/r/C1737), 2022.     
+“National Archives”, [Sea Fencibles Pay list](https://discovery.nationalarchives.gov.uk/details/r/C1737), 2022.     
 
-“The Royal Society”, [Fellows, 2022](royalsociety.org/fellows/?gclid=Cj0KCQjwyMiTBhDKARIsAAJ-9VvVdyjQVx13xbXVoH7u5Z3LiYwiIzNf-fnkIrlC79JQiH___qZivIAaAkEYEALw_wcB)  
+“The Royal Society”, [Fellows, 2022](https://royalsociety.org/fellows/?gclid=Cj0KCQjwyMiTBhDKARIsAAJ-9VvVdyjQVx13xbXVoH7u5Z3LiYwiIzNf-fnkIrlC79JQiH___qZivIAaAkEYEALw_wcB)  
 
-Wateringbury Local History Society [Wateringbury Boy at Trafalgar 1805, 2013](sites.google.com/site/wateringburylocalhistory/topics/people/wateringbury-boy-at-trafalgar1805)      
+Wateringbury Local History Society [Wateringbury Boy at Trafalgar 1805, 2013](https://sites.google.com/site/wateringburylocalhistory/topics/people/wateringbury-boy-at-trafalgar1805)      
 
 Manvel. R, “Britannica”, Ellen Terry,  www.britannica.com/biography/Ellen-Terry    
 
-“Watts Gallery”, Ellen Terry The Painters Actress, [Youtube](www.youtube.com/watch?v=yQnqHpfoZLk),2014.     
+“Watts Gallery”, Ellen Terry The Painters Actress, [Youtube](https://www.youtube.com/watch?v=yQnqHpfoZLk),2014.     
 
 [The Watts Story](https://www.wattsgallery.org.uk/about-us/watts-story/#:~:text=George%20Frederic%20Watts%20OM%2C%20RA,him%20the%20title%20England's%20Michelangelo), 2022.   
 
-[Where Memories Meet.com](www.wherememoriesmeet.com/) 2022.   
+[Where Memories Meet.com](https://www.wherememoriesmeet.com/) 2022.   
 
 Whiting, D. “Wateringbury, In the Steps of George Newman and Beyond.” Mike Whiting, 2013

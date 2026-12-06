@@ -12,7 +12,7 @@ toc: false
 ---
 
 
-Virginia Woolf’s relationship to and feelings about Kent are most often explored via her visits to [Sissinghurst Castle Garden](Q1971996), where her friend and lover [Vita Sackville-West]({{ site.baseurl }}//20c/20c-sackville-west-biography) crafted a literary bolthole amidst the crumbling towers and sprawling rose gardens. In a poem dedicated to Woolf, written in 1930, Vita elucidates:
+Virginia Woolf’s relationship to and feelings about Kent are most often explored via her visits to [Sissinghurst Castle Garden](Q1971996), where her friend and lover [Vita Sackville-West]({{ site.baseurl }}/20c/20c-sackville-west-biography/) crafted a literary bolthole amidst the crumbling towers and sprawling rose gardens. In a poem dedicated to Woolf, written in 1930, Vita elucidates:
 <br><br>
 “...[I]n and out of these decaying halls   
 I move, and not a ripple, not a quiver   
@@ -22,7 +22,7 @@ These themes of stagnancy and fluidity, of the shapes water makes metaphorically
 
 {% include embed/image.html src="wc:Statue_in_the_Gardens_at_Sissinghurst_Castle.jpg" aspect="1.333" caption="Statue in the Gardens at Sissinghurst" %}
 
-Vita’s purchase and reclamation of the Sissinghurst Castle estate was in direct response to the outmoded laws which prevented her from inheriting her family home, [Knole](Q1285144) Castle, also in Kent. As well as using houses and gardens as structural devices in several of her other texts, Virginia Woolf directly references this loss in _Orlando_ (1928), where the themes of gender, inheritance and literary prowess both highlight Vita’s plight and gently mock the levels of aristocratic society her friend moved within. Woolf emphasises the link between Vita’s experiences and her ‘fictional biography’ by including several photos of [Vita]({{ site.baseurl }}//20c/20c-sackville-west-biography), with the text being one of the first to include photographs.
+Vita’s purchase and reclamation of the Sissinghurst Castle estate was in direct response to the outmoded laws which prevented her from inheriting her family home, [Knole](Q1285144) Castle, also in Kent. As well as using houses and gardens as structural devices in several of her other texts, Virginia Woolf directly references this loss in _Orlando_ (1928), where the themes of gender, inheritance and literary prowess both highlight Vita’s plight and gently mock the levels of aristocratic society her friend moved within. Woolf emphasises the link between Vita’s experiences and her ‘fictional biography’ by including several photos of [Vita]({{ site.baseurl }}/20c/20c-sackville-west-biography/), with the text being one of the first to include photographs.
 <br><br>
 The National Trust confirms that:
 <br><br>
@@ -30,7 +30,7 @@ In ‘Orlando: A Biography’, the main character is always in possesion of thei
 
 {% include embed/image.html src="wc:Knole_Park.jpg" aspect="1.333" caption="Knole Park" %}
 
-Virginia Woolf’s relationship with Kent is not limited to her relationship with [Vita]({{ site.baseurl }}//20c/20c-sackville-west-biography), however, and there are numerous references to visits to the country from her early diaries and letters, written long before she first met Vita in 1922. Most clearly, in a 1904 letter to Emma Vaughan, she said, ‘There is no lovelier place than [Canterbury](Q29303) ... that I say with my hand on my heart as I sit in Florence--and I have seen Venice too.’ (April 25th 1904, Letters [L] 1 138).
+Virginia Woolf’s relationship with Kent is not limited to her relationship with [Vita]({{ site.baseurl }}/20c/20c-sackville-west-biography/), however, and there are numerous references to visits to the country from her early diaries and letters, written long before she first met Vita in 1922. Most clearly, in a 1904 letter to Emma Vaughan, she said, ‘There is no lovelier place than [Canterbury](Q29303) ... that I say with my hand on my heart as I sit in Florence--and I have seen Venice too.’ (April 25th 1904, Letters [L] 1 138).
 
 In a life often impacted by feelings of constraint, it is significant that Woolf found the city of [Canterbury]({{ site.baseurl }}/canterbury/20c-canterbury-overview) to be a place of refuge and relief and even fun. In the same letter to Vaughan, she jokes about the “sacred precincts” of the city, enquiring as to whether her friend had ‘run away with’ the Dean (of Canterbury Cathedral). Photographic and diary records suggest the young Woolf visited the area often as a child, with relatives living in Harbledown. In 1910, after one of her earlier periods of poor mental health, Woolf spent a longer period of time convalescing at Moat House in Blean, writing of the Tudor property in her letters:
 <br><br>

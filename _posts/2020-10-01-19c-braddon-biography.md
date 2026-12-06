@@ -23,7 +23,7 @@ The 1863 novel _Aurora Floyd_ opens with a description of 'the rich darkness of 
 
 {% include embed/map.html center="Q922739" zoom="12" markers="Q922739" allmaps="9fdfcd0d2307e89c~Letts 1883" %}
 
-But in her novels Thanet is referenced as a somewhat unadventurous holiday location. In the 1880 _Barbara_ a mother and daughter enjoy ‘a delightful change of air at quiet little [Broadstairs](Q922739), with alternations of gaiety at [Margate]({{ site.baseurl }}/dickens/19c-margate) and [Ramsgate]({{ site.baseurl }}/dickens/19c-ramsgate)’. 
+But in her novels Thanet is referenced as a somewhat unadventurous holiday location. In the 1880 _Barbara_ a mother and daughter enjoy ‘a delightful change of air at quiet little [Broadstairs](Q922739), with alternations of gaiety at [Margate]({{ site.baseurl }}/19c/19c-margate/) and [Ramsgate]({{ site.baseurl }}/19c/19c-ramsgate/)’. 
 _Gerard, or, The World, The Flesh and The Devil_ (1891) whimsically suggests that a character who spends the summer in ‘some Bad in Bohemia’, identified only as ‘a Bad with a crackjaw name’, never gets further than the Thanet coast:   
 
 _I believe he invents a name and a Bad every summer, and then goes quietly and lives up the country between Broadstairs and [Birchington](Q865021), and basks all day upon some solitary stretch of sand, or on the edge of some lonely cliff, where the North sea breezes blow above the rippling whiteness of the wheat; and lies in the sunshine, and plans fresh impostures for the winter season._

@@ -59,7 +59,7 @@ In the winter of 1910, Sambourne, who was suffering from ill health, stayed at t
 [^ref4]: [Linley Sambourne's Diary](https://www.rbkc.gov.uk/pdf/LSH1896v3.pdf)   
 [^ref5]: https://www.spectator.co.uk/article/fine-artist-but-a-dirty-old-man   
 [^ref6]: _Dover Express - Friday 17 July 1908.   
-[^ref7]: Wilkins, Emma. "Life behind the green baize door." _Times_, 11 Aug. 1997, p. 9. [The Times Digital Archive](link.gale.com/apps/doc/IF0502228478/GDCS? u=ccc_uni&sid=bookmark-GDCS&xid=b45925bf). Accessed 14 July 2021.   
+[^ref7]: Wilkins, Emma. "Life behind the green baize door." _Times_, 11 Aug. 1997, p. 9. [The Times Digital Archive](https://link.gale.com/apps/doc/IF0502228478/GDCS?u=ccc_uni&sid=bookmark-GDCS&xid=b45925bf). Accessed 14 July 2021.   
 [^ref8]: https://www.rbkc.gov.uk/subsites/museums/18staffordterrace/theworkoflinleysambourne/photography/thefemalemodel.aspx   
 [^ref9]: [Linley Sambourne's Diary](https://www.rbkc.gov.uk/pdf/LSH1906v2.pdf)   
 [^ref10]: [Linley Sambourne's Diary](https://www.rbkc.gov.uk/pdf/LSH1906v2.pdf)   

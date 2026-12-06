@@ -49,7 +49,7 @@ His life in Westgate, where he would walk with his own cats on the beach at dusk
 into Westgate’s late Victorian society, was a mixture of personal sadness and joy at the public’s acclaim. As the only male in the household, the girls were proud of their famous brother. Though disorganised and, at times, tyrannical, he escorted them to the assembly rooms and to tennis parties, all basking in his reflected glory.
 
 His sister Marie’s deteriorating mental health had caused great concern for many years and she was eventually admitted to St Augustine’s Hospital at
-Chartham, near [Canterbury]({{ site.baseurl }}/canterbury/20c-canterbury-home), in 1901 after being certified insane.  She would die there in 1913.
+Chartham, near [Canterbury]({{ site.baseurl }}/canterbury/20c-canterbury-overview/), in 1901 after being certified insane.  She would die there in 1913.
 
 {% include embed/image.html src="wc:Westgate_Bay_-_geograph.org.uk_-_1931362.jpg" aspect="2.827" caption="Westgate Bay" %}
 

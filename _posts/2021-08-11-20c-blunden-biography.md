@@ -18,7 +18,7 @@ toc: false
 
 {% include embed/image.html src="wc:High_Street%2C_Yalding%2C_Kent_-_geograph.org.uk_-_2431758.jpg" aspect="1.333" caption="High Street, Yalding, Kent" %}
 
-Edmund Blunden, poet, author and critic, was born on the 1st of November 1896, in London. His sister Charlotte was born two years later at [Sandgate]({{ site.baseurl }}/placesqz/sandgate-overview/) where their father was working as a supply teacher, but shortly after this the family moved to Yalding, near Maidstone where his parents both taught at the village school. He described the village with affection, saying "I could wish that every child had such a place to grow up in."[^ref2] It was here that he developed his love of the English countryside and appreciation of nature. A reviewer of his 1931 poetry anthology _Poems 1914-1930_ wrote:
+Edmund Blunden, poet, author and critic, was born on the 1st of November 1896, in London. His sister Charlotte was born two years later at [Sandgate]({{ site.baseurl }}/placesrz/sandgate-overview/) where their father was working as a supply teacher, but shortly after this the family moved to Yalding, near Maidstone where his parents both taught at the village school. He described the village with affection, saying "I could wish that every child had such a place to grow up in."[^ref2] It was here that he developed his love of the English countryside and appreciation of nature. A reviewer of his 1931 poetry anthology _Poems 1914-1930_ wrote:
 
 'Two influences stand out clearly and unmistakably; that of Kent, his native countryside, and that of the war. Mr Blunden is a thorough Kentishman. That probably is why he succeeds so admirably in recreating the very soul and atmosphere of the southern counties.'[^ref3]
 

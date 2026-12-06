@@ -19,7 +19,7 @@ _‘Belonging to the house, but unfortunately placed on the other side of the hi
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/b396b55e-3149-4a0f-a9fc-bfbf753395f4.jpg" aspect="0.632" caption="The Chalet at Gadshill Rochester, Kent Source: Forster, II, 153" %}
 
-Given to Dickens by his actor friend Charles Fechter for Christmas 1864, the two-storey wooden chalet was originally positioned at one end of an underground tunnel leading from [Gad's Hill](dickens-gads-hill) to a small field on the other side of the road outside the house. Dickens wrote the last words of [_Edwin Drood_]({{ site.baseurl }}/dickens/edwin-drood-curated-walk) here.
+Given to Dickens by his actor friend Charles Fechter for Christmas 1864, the two-storey wooden chalet was originally positioned at one end of an underground tunnel leading from [Gad's Hill](/dickens/dickens-gads-hill/) to a small field on the other side of the road outside the house. Dickens wrote the last words of [_Edwin Drood_]({{ site.baseurl }}/dickens/edwin-drood-curated-walk) here.
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/5c3cfffa-911e-44cf-ab35-28b94bf80418.jpg" aspect="1.5" caption="Gad's Hill, Rochester" attribution="Benjamin Mortley" %}
 
@@ -27,7 +27,7 @@ Summer houses of various kinds featured prominently in the Victorian imagination
 
 {% include embed/image.html src="wc:Dora_Spenlow_from_David_Copperfield_art_by_Frank_Reynolds.jpg" aspect="0.723" caption="Artwork by Frank Reynolds (1876-1953)" %}
 
-Constructed in a piece of land opposite [Gad's Hill](dickens-gads-hill), Dickens used it as a summer study, even having an underground passage built to avoid the necessity of crossing the road every morning. Five mirrors were added that served to ‘reflect and refract in all kinds of ways the leaves that are quivering at the windows, and the great fields of waving corn, and the sail dotted river. My room is up among the branches of the trees; and the birds and the butterflies fly in and out, and the green branches shoot in, at the open windows, and the lights and shadows of the clouds come and go with the rest of the company.’[^ref3] Like others who work from home – and not surprisingly with all this to look at - Dickens complained that on occasion ‘I sit in the chalet, like Mariana in the Moated Grange – and to as much purpose’.[^ref4]
+Constructed in a piece of land opposite [Gad's Hill](/dickens/dickens-gads-hill/), Dickens used it as a summer study, even having an underground passage built to avoid the necessity of crossing the road every morning. Five mirrors were added that served to ‘reflect and refract in all kinds of ways the leaves that are quivering at the windows, and the great fields of waving corn, and the sail dotted river. My room is up among the branches of the trees; and the birds and the butterflies fly in and out, and the green branches shoot in, at the open windows, and the lights and shadows of the clouds come and go with the rest of the company.’[^ref3] Like others who work from home – and not surprisingly with all this to look at - Dickens complained that on occasion ‘I sit in the chalet, like Mariana in the Moated Grange – and to as much purpose’.[^ref4]
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/11fbd10c-4977-45e6-8713-df4c593a5574.jpg" aspect="1.5" caption="Dickens's Writing Chalet" attribution="Benjamin Mortley" %}
 

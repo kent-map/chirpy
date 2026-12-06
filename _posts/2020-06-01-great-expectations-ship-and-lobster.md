@@ -35,7 +35,7 @@ Magwitch’s last hours of freedom before his arrest by Customs officials are sp
 {% include embed/map.html center="Q676689" zoom="10" markers="Q676689" allmaps="~Kent 1904" %}
 
 Once again Pip finds himself aiding an escaped convict in a lonely place. Even today the inn is in an isolated position, down a narrow byway with few near neighbours  – at least one bewildered sat nav has been known to give directions straight past it and into the river. Pip hints darkly at smuggling (seemingly basing his judgement as much on its being ‘a dirty place enough’ as on its convenient location). But if he signals a certain middle class fastidiousness in this comment, he has nonetheless chosen to align himself with the outcast criminal of his first meeting, ‘A man who had been soaked in water, and smothered in mud’.[^ref1]  In a final act of poetic justice it is the gentlemanly Compeyson rather than Magwitch who is drowned after the antagonists re-enact their struggle on the marshes, again with Pip as a helpless spectator.   
-See also [Mobile Landscapes](mobile-landscapes).
+See also [Mobile Landscapes](/dickens/mobile-landscapes/).
 
 {% include embed/image.html src="wc:Magwitch_and_Copeyson_struggling%2C_by_F.A._Fraser.jpeg" aspect="1.444" caption="Magwitch and Compeyson struggling by F.A. Fraser" %}
 

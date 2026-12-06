@@ -12,7 +12,7 @@ toc: false
 ---
 
 
-The battle of the Somme in the summer of 1916 demonstrated just how attritional and industrialised the war on the Western Front had become, with hundreds of thousands of human casualties accompanied by an unprecedented consumption of material. With nearly 2 million men in the field, the British and imperial army required a staggering amount of supplies just for daily living, and that was before the stockpiling of weapons and ammunition in preparation for yet another offensive. With the military ports of [Folkestone]( 20c-folkestone-ww1) and Southampton at capacity, the government had to develop another port to ensure the availability of sufficient manpower and machinery of war to defeat the German army.
+The battle of the Somme in the summer of 1916 demonstrated just how attritional and industrialised the war on the Western Front had become, with hundreds of thousands of human casualties accompanied by an unprecedented consumption of material. With nearly 2 million men in the field, the British and imperial army required a staggering amount of supplies just for daily living, and that was before the stockpiling of weapons and ammunition in preparation for yet another offensive. With the military ports of [Folkestone]( /20c/20c-folkestone-ww1/) and Southampton at capacity, the government had to develop another port to ensure the availability of sufficient manpower and machinery of war to defeat the German army.
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/images/main/20c/Richborough_Ferry_1916-19_PC19-077.jpg" aspect="1.576" caption="Richborough Ferry 1916-1919" %}
 

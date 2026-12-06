@@ -23,7 +23,7 @@ Julian Symons was a poet and a prolific author of both history and crime fiction
 
 Like Holmes, Symons spent much of his life in London. But he enjoyed time in Kent as early as 1938, when he spent a formative holiday with the poet Roy Fuller and his wife. They initially considered St Margaret’s Bay, before opting for the area of [Romney Marsh](Q1506093).[^ref4] The journey started at the Fullers’ home in [Kennington](Q6390913) near Ashford, from where the party took a train to [Sandling](Q7416410) to connect with the Romney, Hythe and [Dymchurch](Q2796278) railway to St Mary’s Bay.[^ref5]  Here they spent a fortnight in a bungalow, where they ‘read poetry aloud, talked about current poetry and poets, argued about politics, discussed cricket prospects, played a sort of tennis quoits in the garden’ until ‘At the end of two weeks we had all run out of money.’[^ref6]
 <br><br>
-This experience probably influenced the backdrop of _The Paper Chase_ (1956), in which gangster and former MP Johnny Bogue makes his headquarters in Bramley Hall in an isolated area of [Romney Marsh]({{ site.baseurl }}/placesqz/romney-overview) before WW2. 
+This experience probably influenced the backdrop of _The Paper Chase_ (1956), in which gangster and former MP Johnny Bogue makes his headquarters in Bramley Hall in an isolated area of [Romney Marsh]({{ site.baseurl }}/landscape/romney-writers/) before WW2. 
 
 {% include embed/image.html src="wc:St_Mary%27s_Bay%2C_Dec_2020_01.jpg" aspect="1.333" caption="St Mary's Bay" %}
 
@@ -49,7 +49,7 @@ His destination Bramley Hall is in [Greatstone-on-Sea](Q5601499) (the Bramley of
 
 By this time Symons and his family had moved back to London, but they came back in 1963[^ref14]  to take up residence at Barling House, Brookland, in Romney Marsh.
 <br><br>
-His own literary interests can glimpsed in the nod to [Dickens]({{ site.baseurl }}/dickens). [David Copperfield]({{ site.baseurl }}/dickens/david-copperfield-curated-walk) of course makes his way to [Dover]({{ site.baseurl }}/19c/19c-dover/) a few miles along the coast, where he will successfully plead with his aunt to rescue him from the guardianship of Mr Murdstone. Symons had published a book on [Dickens]({{ site.baseurl }}/dickens) in 1951; as a guest on Desert Island Discs many years later he opted for [_Bleak House_]({{ site.baseurl }}/dickens/bleak-house-deal) as his island book.
+His own literary interests can glimpsed in the nod to [Dickens]({{ site.baseurl }}/dickens/dickens-biography/). [David Copperfield]({{ site.baseurl }}/dickens/david-copperfield-curated-walk) of course makes his way to [Dover]({{ site.baseurl }}/19c/19c-dover/) a few miles along the coast, where he will successfully plead with his aunt to rescue him from the guardianship of Mr Murdstone. Symons had published a book on [Dickens]({{ site.baseurl }}/dickens/dickens-biography/) in 1951; as a guest on Desert Island Discs many years later he opted for [_Bleak House_]({{ site.baseurl }}/dickens/bleak-house-deal) as his island book.
 <br><br>
 _The Belting Inheritance_ (1965) also speaks to the complexities of the past. The narrator tells the story of his informal adoption some years after the war, by an ageing relative with an estate near Folkestone, ‘My immediate reaction as I looked at the forbidding spires of the Victorian Gothic front was that I was being taken to live in a church.’[^ref15]  When a letter arrives purporting to be from the woman’s adored son (believed to have been killed in action), the rest of the family are not convinced.
 

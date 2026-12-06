@@ -18,13 +18,13 @@ _The curious colours of the folk afield / The raven hair, the flamy silk, the bl
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/b8c85c59-97a0-45db-befb-36c7a779740c.jpg" aspect="1.33" caption="Incidents of Hop gathering" %}
 
 The term ‘othering’ describes the classification of another person or group as belonging to a culturally or socially inferior category. The ‘other’ is different, the opposite of ‘self’, or ‘us’. Othering distances the ‘self’ from what it believes it is not – the crude, barbarous, uncivilised. This may include denigration, or romanticising of subaltern groups, for example rural labourers, the urban poor, itinerant workers. While othering may displace people to the margins of society, they may still be regarded as quintessential elements of place or shared landscapes.   
-Itinerant hop and fruit pickers are certainly seen as transient but archetypal characters within the landscapes of Kent. Traditionally London families helped with the hop harvest as a ‘paid holiday’, while other ‘travellers’ followed the seasons and the various fruit harvests; these have been variously discussed in the [literature on Kent]({{ site.baseurl }}/20c-hop-picking). 
+Itinerant hop and fruit pickers are certainly seen as transient but archetypal characters within the landscapes of Kent. Traditionally London families helped with the hop harvest as a ‘paid holiday’, while other ‘travellers’ followed the seasons and the various fruit harvests; these have been variously discussed in the [literature on Kent]({{ site.baseurl }}/20c/20c-hop-picking/). 
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/8b2c869f-fca1-462c-9f35-0ec431e15266.jpg" aspect="1.333" caption="Hopping" attribution="Private collection" %}
 
-[Donald Maxwell]({{ site.baseurl }}/20c-maxwelld-biography), in _The Enchanted Road_ (1927) sentimentalises his encounters in the hop gardens, despite characterising the pickers as ‘out of place’, as intruders into his idyll:
+[Donald Maxwell]({{ site.baseurl }}/20c/20c-maxwelld-biography/), in _The Enchanted Road_ (1927) sentimentalises his encounters in the hop gardens, despite characterising the pickers as ‘out of place’, as intruders into his idyll:
 _‘Being the first week in September, the land was full of nomadic Londoners, and the smoke from countless fires bore witness to the annual invasion.’_     
-Similarly, Blunden, in his exoticised description of [hop pickers]( ](/20c-hop-picking)) in the poem quoted at the start, uses an incursion metaphor - of ‘tattered armies gathered to the spoil … fierce of eye and tongue’ 
+Similarly, Blunden, in his exoticised description of [hop pickers](/20c/20c-hop-picking/) in the poem quoted at the start, uses an incursion metaphor - of ‘tattered armies gathered to the spoil … fierce of eye and tongue’ 
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/e20400b8-e3ad-4655-9f1c-ac49f1846682.jpg" aspect="1.333" %}
 
@@ -44,7 +44,7 @@ Church’s own encounter is less threatening, but very much a critique of a suba
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/637f0dd1-a51b-4b63-851c-5cd9ab8ffdc5.jpg" aspect="1.333" caption="Hops" attribution="Michelle Crowther" %}
 
 More ‘sociological’ treatments were provided by Jack London and George Orwell, both joined the ‘tramps’ and others from London desperately drawn to the ‘hopping’ for the wages. London’s book _People of the Abyss_ (1903) examined the slum conditions of the East End of London as he experienced them during 1902, including ‘hopping’ in Kent. Orwell encountered similarly poor conditions during 1931. At one farm he was refused work, as the farmer could not provide adequate accommodation and Government inspectors were actively checking conditions. This effectively meant large numbers of unemployed Londoners could not get crucial employment in the hop-fields.   
-For fictional accounts of hop picking see [Hop Picking and the Literary Imagination](20c-hop-picking)   
+For fictional accounts of hop picking see [Hop Picking and the Literary Imagination](/20c/20c-hop-picking/)   
 
 {% include embed/image.html src="wc:Hopping_in_Kent-_Hop-picking_in_Yalding%2C_Kent%2C_England%2C_UK%2C_1944_D22173.jpg" aspect="1.347" caption="Hop picking in Yalding, Kent, 1944" %}
 

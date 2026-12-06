@@ -31,6 +31,6 @@ See also [Magwitch]({{ site.baseurl }}/dickens/great-expectations-curated-walk)
 ### Bibliography
 
 Emsley, Clive, _Crime and society in England 1750-1900_  4th Ed. Harlow: Pearson, 2010.   
-See also [National Justice Museum](nationaljusticemuseum.org.uk)
+See also [National Justice Museum](https://nationaljusticemuseum.org.uk)
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/images/main/18c/1U8A1283-01.jpg" aspect="0.857" caption="Wax seal" attribution="© Astrid Stilma By permission of Patrick Marrin" %}

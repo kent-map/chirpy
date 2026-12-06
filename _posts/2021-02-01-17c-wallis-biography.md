@@ -89,7 +89,7 @@ After the Glorious Revolution of 1688, Wallis worked for William III, decipherin
 
 {% include embed/image.html src="wc:Portrait_of_William_III_%284672159%29.jpg" aspect="0.69" caption="William III" %}
 
-Today, the John Wallis Academy in Ashford is named after him in recognition of his importance to the field of mathematics. Other mathematicians associated with Kent include [John Edensor Littlewood](19-edensor-littlewood), who researched Diophantine analysis and the Riemann zeta function and Ada Lovelace who spent her summers in Kent. 
+Today, the John Wallis Academy in Ashford is named after him in recognition of his importance to the field of mathematics. Other mathematicians associated with Kent include [John Edensor Littlewood](/19c/19c-edensor-littlewood/), who researched Diophantine analysis and the Riemann zeta function and Ada Lovelace who spent her summers in Kent. 
 
 Research for this article was undertaken by Barnaby and Charlie as part of the Duke of Edinburgh scheme and written up by Michelle Crowther. This article was published: 16 December 2021.
 

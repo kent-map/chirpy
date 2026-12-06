@@ -23,7 +23,7 @@ Harmsworth married Mary Milner in 1888 and the couple spent their honeymoon in [
 
 {% include embed/map.html center="Q375314" zoom="12.5" markers="Q375314" allmaps="9537d136c6cd0dac~Kent Railway Map" %}
 
-Harmsworth was known for his generosity to local causes. He was one of the organisers (or at least, supporters) of the first [Dickens]({{ site.baseurl }}/dickens/) Festival in [Broadstairs](Q922739) in 1897,  with the aim of raising funds for a Fishermen and Boatmen’s clubhouse and reading room.  It was rumoured that Henry Dickens and Mary Angela Dickens had offered to give readings, and Harmsworth lent his own collection of relics for the occasion.  Dolly Varden was ‘fascinatingly embodied by Mrs Alfred Harmsworth’.  
+Harmsworth was known for his generosity to local causes. He was one of the organisers (or at least, supporters) of the first [Dickens]({{ site.baseurl }}/dickens/dickens-biography/) Festival in [Broadstairs](Q922739) in 1897,  with the aim of raising funds for a Fishermen and Boatmen’s clubhouse and reading room.  It was rumoured that Henry Dickens and Mary Angela Dickens had offered to give readings, and Harmsworth lent his own collection of relics for the occasion.  Dolly Varden was ‘fascinatingly embodied by Mrs Alfred Harmsworth’.  
 
 From 1894-97 Harmsworth also funded the Jackson-Harmsworth Arctic expedition, including [Dover]({{ site.baseurl }}/19c/19c-dover) resident [Dr Reginald Koettlitz]({{ site.baseurl }}/19c/19c-koettlitz-biography).
 

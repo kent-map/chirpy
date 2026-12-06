@@ -56,7 +56,7 @@ In 1811, the Duke, now under pressure from the royal family to marry, separated 
 
 {% include embed/map.html center="Q736439" zoom="13" markers="Q736439" allmaps="3cec6f180298eeb9~Mudge 1801" %}
 
-In the following February, Dora toured [Dover]({{ site.baseurl }}/19c/19c-dover) and [Deal]({{ site.baseurl }}/19c/19c-deal), giving performances of Widow Cheerly, Violante, Letitia Hardy, and Lady Teazel in Sheridan’s _The School for Scandal_. In the summer she gave 10 performances at Margate – these were to be her last.[^ref21] The Duke had  withdrawn his support and Mrs Jordan moved to the continent where she was to die in 1816. As well as acting, Dora wrote plays and songs, which she performed on stage, as well as encouraging work by other female playwrights.   
+In the following February, Dora toured [Dover]({{ site.baseurl }}/19c/19c-dover) and [Deal]({{ site.baseurl }}/placesad/deal/), giving performances of Widow Cheerly, Violante, Letitia Hardy, and Lady Teazel in Sheridan’s _The School for Scandal_. In the summer she gave 10 performances at Margate – these were to be her last.[^ref21] The Duke had  withdrawn his support and Mrs Jordan moved to the continent where she was to die in 1816. As well as acting, Dora wrote plays and songs, which she performed on stage, as well as encouraging work by other female playwrights.   
 <br>
 Banner image credit: The Tar and the Jordan! (BM 1868,0808.6131), © The Trustees of the British Museum, released as CC BY-NC-SA 4.0.
 

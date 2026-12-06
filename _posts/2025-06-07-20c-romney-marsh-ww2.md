@@ -24,7 +24,7 @@ To prepare for a possible invasion, thousands of pillboxes were constructed acro
 
 {% include embed/image.html src="wc:Pill_Box%2C_Royal_Military_Canal_-_geograph.org.uk_-_394560.jpg" aspect="1.438" caption="Pill box, Royal Military Canal" %}
 
-In the end, Operation Sea Lion was never launched. The ability for Germany to successfully carry out the invasion was dependent on the Luftwaffe’s ability to gain air superiority over the Royal Air Force (RAF). Control over the British skies ensured German troops safe crossing across the English Channel. The RAF’s resistance during the [Battle of Britain](https://www.kent-maps.online//20c/20c-battle-of-britain-memorial/) ultimately forced Hitler to abandon Operation Sea Lion – changing the course of the war in Western Europe.
+In the end, Operation Sea Lion was never launched. The ability for Germany to successfully carry out the invasion was dependent on the Luftwaffe’s ability to gain air superiority over the Royal Air Force (RAF). Control over the British skies ensured German troops safe crossing across the English Channel. The RAF’s resistance during the [Battle of Britain](/20c/20c-battle-of-britain-memorial/) ultimately forced Hitler to abandon Operation Sea Lion – changing the course of the war in Western Europe.
 
 {% include embed/image.html src="wc:Battle_of_Britain_%28Paul_Nash%29.png" aspect="1.495" caption="Battle of Britain" %}
 
