@@ -120,6 +120,12 @@ Changing the selection later means moving `hero: true` between essays and, for t
 - Slides are `<img>` elements with alt text, not CSS backgrounds.
 - `assets/img/hero.jpg` is deleted; only `index.html` refers to it, and the social preview uses `/assets/img/kmo.png`.
 
+### Side effect accepted (Ron, 2026-12-06)
+
+Essays get their "Updated" date from their last git commit (`_plugins/posts-lastmod-hook.rb`).
+Adding or changing `hero` fields therefore marks those essays as updated and moves them into the sidebar's "Recently Updated" list, as `featured: true` already does.
+This is accepted; the date logic is not changed.
+
 ## Left to the builder
 
 - Exact timings, gradient and control styling, matched to the Chirpy theme in light and dark modes.
