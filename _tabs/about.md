@@ -64,7 +64,7 @@ Brooke Altringham is a history student with a passion for twentieth century hist
 
 ![Pat Argar](https://raw.githubusercontent.com/kent-map/forum/main/Pat_Argar.jpg){: .right}
 
-Dr Pat Argar has a PhD from Canterbury Christ Church University. Her research interests include the writing of Sheila Kaye-Smith, the family history of the Comport family and all things rural (especially with relation to Romney Marsh, where she lives). Blog: [theruralwriterblog.wordpress.com](theruralwriterblog.wordpress.com)
+Dr Pat Argar has a PhD from Canterbury Christ Church University. Her research interests include the writing of Sheila Kaye-Smith, the family history of the Comport family and all things rural (especially with relation to Romney Marsh, where she lives). Blog: [theruralwriterblog.wordpress.com](https://theruralwriterblog.wordpress.com)
 
 
 ## Liz Askey

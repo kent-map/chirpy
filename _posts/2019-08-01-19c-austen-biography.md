@@ -13,14 +13,14 @@ toc: false
 
 **16 December 1775 - 18 July 1817**    
 
-**Places:** Ashford, [Canterbury]({{ site.baseurl }}/austen/austen-canterbury), [Chilham]({{ site.baseurl }}/austen/austen-chilham), Dartford, Eastwell, [Godmersham]({{ site.baseurl }}/austen/austen-godmersham), Goodnestone & Rowling, [Ramsgate]({{ site.baseurl }}/austen/austen-ramsgate), [Sevenoaks]({{ site.baseurl }}/austen/austen-sevenoaks), Tonbridge, [Tunbridge Wells]({{ site.baseurl }}/austen/austen-tunbridge-wells)
+**Places:** Ashford, [Canterbury]({{ site.baseurl }}/austen/austen-canterbury), [Chilham]({{ site.baseurl }}/austen/austen-chilham-castle/), Dartford, Eastwell, [Godmersham]({{ site.baseurl }}/austen/austen-godmersham), Goodnestone & Rowling, [Ramsgate]({{ site.baseurl }}/austen/austen-ramsgate), [Sevenoaks]({{ site.baseurl }}/austen/austen-sevenoaks), Tonbridge, [Tunbridge Wells]({{ site.baseurl }}/austen/austen-tunbridge-wells)
 <br><br>
 ‘Are you pleased with Kent?’   
 _Pride and Prejudice_
 <br><br>
 One of the greatest English novelists of all time, Jane Austen visited Kent regularly to see her brother, Edward Austen Knight, who lived first at [Rowling House](Q26324024), near Goodnestone, where Austen stayed in 1794 and 1796, and later at the magnificent [Godmersham Park]({{ site.baseurl }}/austen/austen-godmersham), where Austen visited six times between 1798 and 1813.  During or shortly after her visit to Rowling in 1796, Austen began writing ‘First Impressions’, the story which was later published as _Pride and Prejudice_ in 1813.  The novel may reflect, in the figure of Lady Catherine De Bourgh, for example, some of the class snobbery Austen witnessed in mixing with what she termed “East Kent wealth”.
 <br><br>
-During her extended stays with her brother, Austen enjoyed frequent trips to [Canterbury]({{ site.baseurl }}/austen/austen/-canterbury) as well as occasional outings to [Ashford](Q725261), Eastwell Manor, and [Ramsgate]({{ site.baseurl }}/austen/austen-ramsgate).  She often travelled into Kent via [Dartford](Q858775), where she and her family dined and lodged at the now-demolished Bull and George.  
+During her extended stays with her brother, Austen enjoyed frequent trips to [Canterbury]({{ site.baseurl }}/austen/austen-canterbury/) as well as occasional outings to [Ashford](Q725261), Eastwell Manor, and [Ramsgate]({{ site.baseurl }}/austen/austen-ramsgate).  She often travelled into Kent via [Dartford](Q858775), where she and her family dined and lodged at the now-demolished Bull and George.  
 
 {% include embed/image.html src="wc:CassandraAusten-JaneAusten%28c.1810%29_intensified.jpg" aspect="0.775" caption="Jane Austen" %}
 

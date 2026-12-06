@@ -16,7 +16,7 @@ toc: false
 
 ### **Brief History and Construction**
 
-Located on the Southeast coast of England in Kent, Dover Castle stands proud over the white cliffs, which have naturally defended the site against invaders for centuries.[^1] Referred to as 'The Key to England' or *'Clavis Angilae'* by Matthew Paris, the structure has been subject to great change over the ages.[^2] The site's history dates back to the Iron Age, with archaeologists discovering evidence for an Iron Age Hillfort surrounding the Anglo-Saxon Church.[^3] This Grade I listed monument also includes one surviving Roman lighthouse, dating to around the first century AD, and a series of tunnels beneath the main castle, dating to the thirteenth and [twentieth centuries](https://www.kent-maps.online//20c/20c-secret-tunnels/).[^4]
+Located on the Southeast coast of England in Kent, Dover Castle stands proud over the white cliffs, which have naturally defended the site against invaders for centuries.[^1] Referred to as 'The Key to England' or *'Clavis Angilae'* by Matthew Paris, the structure has been subject to great change over the ages.[^2] The site's history dates back to the Iron Age, with archaeologists discovering evidence for an Iron Age Hillfort surrounding the Anglo-Saxon Church.[^3] This Grade I listed monument also includes one surviving Roman lighthouse, dating to around the first century AD, and a series of tunnels beneath the main castle, dating to the thirteenth and [twentieth centuries](/20c/20c-secret-tunnels/).[^4]
 
 {% include embed/image.html src="wc:Dover_Bodenehr_c1730.jpg" aspect="0.685" caption="Plan of Dover, England, engraved by Gabriel Bodenehr, c.1730" %}
 

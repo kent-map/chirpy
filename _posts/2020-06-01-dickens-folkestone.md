@@ -35,7 +35,7 @@ In October 1855 Dickens read _A Christmas Carol_ to the local Harveian Literary 
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/2e5c30ff-5b87-40d2-9bae-52961b0a1a51.jpg" aspect="0.749" caption="A Christmas Carol" %}
 
-Writing in 1914 Charles G. Harper commented that ‘the people who made holiday at [Folkestone](19c-folkestone) in his time were frankly people who “went to the seaside” and descended to the beach, and sometimes even paddled in the sea, and did the like undignified things.’  Now, he complained, visitors to the Leas had nothing to do with the working class trippers who stayed in lodgings near the beach. ‘The very bands understand to a nicety the differences of ideals and outlook, and render Grieg, Wagner and classical music above, while to the Lower Road audiences they discourse strains of a simpler and more popular kind’[^ref6].
+Writing in 1914 Charles G. Harper commented that ‘the people who made holiday at [Folkestone](/19c/19c-folkestone/) in his time were frankly people who “went to the seaside” and descended to the beach, and sometimes even paddled in the sea, and did the like undignified things.’  Now, he complained, visitors to the Leas had nothing to do with the working class trippers who stayed in lodgings near the beach. ‘The very bands understand to a nicety the differences of ideals and outlook, and render Grieg, Wagner and classical music above, while to the Lower Road audiences they discourse strains of a simpler and more popular kind’[^ref6].
 
 {% include embed/image.html src="wc:Folkestone%2C_The_Leas%2C_Bandstand.jpg" aspect="0.923" caption="Bandstand on the Leas, Folkestone" %}
 

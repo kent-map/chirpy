@@ -10,3 +10,74 @@
 # Linked from English Wikipedia with the wrong section folder (found Nov 2026).
 /music/19c-john-marsh-biography: /19c/19c-john-marsh-biography/
 /20c/20c-florence-warden-biography: /19c/19c-florence-warden-biography/
+
+# Old addresses that Google Search Console reported as 404 (Dec 2026). The
+# essays moved to a different section folder when the site was rebuilt.
+/music/19c-thomas-goodban-biography: /19c/19c-thomas-goodban-biography/
+/music/19c-catch-club: /19c/19c-catch-club/
+/music/19c-catch-music: /19c/19c-catch-music/
+/music/19c-james-shoubridge: /19c/19c-james-shoubridge/
+/music/19c-cathedral-singing: /19c/19c-cathedral-singing/
+/music/19c-music-canterbury: /19c/19c-music-canterbury/
+/17c/17c-william-harvey: /posts/17c-william-harvey/
+/21c/21c-travellers-joy: /posts/21c-travellers-joy/
+/20c/20c-northcliffe-biography: /19c/19c-northcliffe-biography/
+/dickens/broadstairs: /dickens/broadstairs-19th-century/
+/19c/19c-broadstairs: /dickens/broadstairs-19th-century/
+/dickens/19c-margate: /19c/19c-margate/
+/dickens/19c-ramsgate: /19c/19c-ramsgate/
+/dickens/19c-dover: /19c/19c-dover/
+/dickens/dickens-swiss-chalett: /dickens/dickens-swiss-chalet/
+/prisons/convict-hulks: /19c/convict-hulks/
+/crime/crime-overview: /20c/crime-overview/
+/poetry/hoppicking-oulton: /21c/hoppicking-oulton/
+/built/roman-remains-canterbury: /roman/roman-remains-canterbury/
+/built/lullingstone-roman-villa: /roman/lullingstone-roman-villa/
+/built/piers: /19c/piers/
+/seascape/deal: /placesad/deal/
+/19c/19c-deal: /placesad/deal/
+/theatre/canterbury-theatre: /placesad/canterbury-theatre/
+/medieval/14c-joan-kent-biography: /14c/14c-joan-kent-biography/
+/medieval/14c-chaucer: /14c/14c-chaucer/
+/19c/19c-conan-doyle-biography: /19c/19c-conan-doyle/
+/19c/19c-vaughan-stannard-biography: /19c/19c-vaughan-stannard/
+/black-history/martin-cohen-biography: /20c/martin-cohen-biography/
+/placesqz/sandgate-overview: /placesrz/sandgate-overview/
+/placeskz/sandgate-overview: /placesrz/sandgate-overview/
+/canterbury/20c-canterbury-home: /canterbury/20c-canterbury-overview/
+
+# Old section landing pages: now category or tag listings.
+/14c: /categories/14c/
+/15c: /categories/15c/
+/16c: /categories/16c/
+/17c: /categories/17c/
+/18c: /categories/18c/
+/19c: /categories/19c/
+/20c: /categories/20c/
+/21c: /categories/21c/
+/austen: /categories/austen/
+/built: /categories/built/
+/canterbury: /categories/canterbury/
+/churches: /categories/churches/
+/dickens: /categories/dickens/
+/landscape: /categories/landscape/
+/medieval: /categories/medieval/
+/nesbit: /categories/nesbit/
+/roman: /categories/roman/
+/tags/20c: /categories/20c/
+/music: /tags/music-musicians/
+/categories/music: /tags/music-musicians/
+/seascape: /tags/coast-sea/
+/categories/seascape: /tags/coast-sea/
+/prisons: /tags/crime-punishment/
+/categories/prisons: /tags/crime-punishment/
+/crime: /tags/crime-punishment/
+/categories/crime: /tags/crime-punishment/
+/poetry: /tags/poetry/
+/categories/poetry: /tags/poetry/
+/theatre: /tags/arts-performance/
+/categories/theatre: /tags/arts-performance/
+/tags/actors: /tags/arts-performance/
+/wartime: /tags/conflict-war/
+/black-history: /tags/black-history/
+/categories/black-history: /tags/black-history/

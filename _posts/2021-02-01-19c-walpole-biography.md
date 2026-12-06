@@ -37,7 +37,7 @@ Alongside schooling, Walpole’s time in Kent draws reference to reading. It is 
 
 {% include embed/map.html center="Q725261" zoom="12" markers="Q725261" allmaps="e401b16b2669a50d~OS SE 1903" %}
 
-For The King’s School as a possible ‘original’ of Dr Strong’s Academy in _David Copperfield_ see [David Copperfield: a Curated Walk](https://www.kent-maps.online/dickens/david-copperfield-curated-walk/). Walpole wrote the film adaptation for Metro-Goldwyn-Mayer in 1935 and played a minor part himself.
+For The King’s School as a possible ‘original’ of Dr Strong’s Academy in _David Copperfield_ see [David Copperfield: a Curated Walk](/dickens/david-copperfield-curated-walk/). Walpole wrote the film adaptation for Metro-Goldwyn-Mayer in 1935 and played a minor part himself.
 Later diary entries reference Walpole’s friendship with another Kent author, [Joseph Conrad]({{ site.baseurl }}/19c/19c-conrad-biography). Other literary friends and acquaintances with a Kent connection include [Elizabeth von Arnim]({{ site.baseurl }}/20c/20c-vonarnim-biography) and [H. G. Wells]({{ site.baseurl }}/20c/20c-wellshg-biography). The archive of [Sarah Grand]({{ site.baseurl }}/19c/19c-grand-biography) material held by [ICVWW](https://www.canterbury.ac.uk/arts-and-humanities/school-of-humanities/research/victorian-women-writers/centre-for-victorian-women-writers.aspx) includes reviews of his work, suggesting that she admired his writing. However fellow author [Somerset Maugham]({{ site.baseurl }}/20c/20c-maugham-biography) would notoriously pillory Walpole as Alroy Kear in _Cakes and Ale_.   
 <br>
 Banner image credit: William Harvey, General view of King's School Canterbury. Wellcome M0016089, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons.

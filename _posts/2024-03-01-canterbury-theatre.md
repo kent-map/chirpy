@@ -38,7 +38,7 @@ The pageant of St Thomas returned in the reign of Mary I but disappeared once ag
 
 Christopher Marlowe, spy and playwright, was born at 57, St George's Street in 1564 and attended the King's school from 1578 before moving to Cambridge and later London. In 1592, he visited Canterbury to see his play 'The Jew of Malta' performed at the Guildhall.[^ref10]
 <br><br>
-Whilst staying in the city, Marlowe got into a fight with a tailor, William Corkine, at the Cheker of Hope Inn. The inn which also served as a theatre venue, had a galleried courtyard and could accommodate up to 100 pilgrims. It is mentioned in the fifeenth century ‘Tale of Beryn’ a Middle English addition to [Chaucer]({{ site.baseurl }}/medieval/14c-chaucer)'s Canterbury Tales. Corkine claimed that Marlowe had attacked him 'with staff and dagger' but Marlowe claimed that Corkine was the aggressor. In the end they seem to patch things up, as the case was dropped.[^ref11]
+Whilst staying in the city, Marlowe got into a fight with a tailor, William Corkine, at the Cheker of Hope Inn. The inn which also served as a theatre venue, had a galleried courtyard and could accommodate up to 100 pilgrims. It is mentioned in the fifeenth century ‘Tale of Beryn’ a Middle English addition to [Chaucer]({{ site.baseurl }}/14c/14c-chaucer/)'s Canterbury Tales. Corkine claimed that Marlowe had attacked him 'with staff and dagger' but Marlowe claimed that Corkine was the aggressor. In the end they seem to patch things up, as the case was dropped.[^ref11]
 
 {% include embed/image.html src="wc:Plaque_commemorating_the_baptism_of_Christopher_Marlowe_in_1564.jpg" aspect="1.333" caption="Plaque commemoraing the baptism of Christopher Marlowe" %}
 
@@ -100,7 +100,7 @@ Thomas Sidney Cooper's love for the theatre continued and in the late 1850s, he 
 
 {% include embed/image.html src="wc:Joseph_Grimaldi.jpg" aspect="0.841" caption="Joseph Grimaldi as Clown Joey" %}
 
-On November 4th, 'For one night only' [Charles Dickens]({{ site.baseurl }}/dickens/dickens-canterbury) read six chapters of _David Copperfield_ at the Theatre Royal. The report of Dickens's visit in _The Canterbury Journal, Kentish Times and Farmers' Gazette_ was slightly ambivalent about the talents of the great man, as the journalist asked whether there were six chapters of _David Copperfield_  'worthy the elaborate reading bestowed on them by their author.'[^ref32] The reporter also observed that 'his box audience was very large, but the pit and gallery folk have yet to appreciate the great novelist.' The _Kentish Chronicle_ was less ascerbic, describing the house as 'fully and fashionably attended'.[^ref33] 
+On November 4th, 'For one night only' [Charles Dickens]({{ site.baseurl }}/dickens/dickens-biography/) read six chapters of _David Copperfield_ at the Theatre Royal. The report of Dickens's visit in _The Canterbury Journal, Kentish Times and Farmers' Gazette_ was slightly ambivalent about the talents of the great man, as the journalist asked whether there were six chapters of _David Copperfield_  'worthy the elaborate reading bestowed on them by their author.'[^ref32] The reporter also observed that 'his box audience was very large, but the pit and gallery folk have yet to appreciate the great novelist.' The _Kentish Chronicle_ was less ascerbic, describing the house as 'fully and fashionably attended'.[^ref33] 
 
 {% include embed/image.html src="wc:Charles_Dickens_by_Herbert_Watkins_29_April_1858_%28alternate%29.jpg" aspect="0.815" caption="Charles Dickens" %}
 

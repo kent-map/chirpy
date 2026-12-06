@@ -73,7 +73,7 @@ A handwritten note inside the scanned volume indicates that the ‘little select
 ### Bibliography
 
 Gravestone Photographic Resource (GPR) International Directory of Grave, Tomb, War and other Death Memorials. [Online:](https://www.gravestonephotos.com/search/fullnamesearch.php) accessed 16/02/21.       
-Hoare, Edward et al, Memorials of Francis Storr, London, William Rice, 1888; ebook edition 2016; [online:](https:/www.gutenberg.org/files/52768/52768-h/52768-h.htm) accessed 16/02/21.      
+Hoare, Edward et al, Memorials of Francis Storr, London, William Rice, 1888; ebook edition 2016; [online:](https://www.gutenberg.org/files/52768/52768-h/52768-h.htm) accessed 16/02/21.      
 _Kelly’s Directory of Kent 1903_ (extract). [Online:](https://forebears.io/england/kent/brenchley/matfield) accessed 18/02/2021 Stainforth Library of Women’s Writing, Santa Clara University, USA. [Online:](https://www.stainforth.scu.edu) accessed 17/02/21.   
 Storr, Francis et al, _Minnows from Brenchley Brook_ [Verses, etc., by Francis Storr the elder, Francis Storr the younger, and others. Edited by Bernard Bigsby.] MS.notes; British Library Historical Collection edition, nd.    
 Storr, Francis et al. _Minnows of Brenchley Brook_, London, Richard Barrett, 1861.      

@@ -35,7 +35,7 @@ Immediately after the murder Richard fled to [Dover]({{ site.baseurl }}/19c/19c-
 
 {% include embed/map.html center="Q179224" zoom="12" markers="Q179224" allmaps="bd3bb7d13a5d0a88~Moule 1850" %}
 
-[Dickens]({{ site.baseurl }}/dickens) was among those who remained fascinated by the case. The artist W. P. Frith told William R. Hughes that on one occasion he went with [Dickens]({{ site.baseurl }}/dickens)  and Georgina Hogarth to the [Leather Bottle Inn]({{ site.baseurl }}/dickens/pickwick-papers-leather-bottle), ‘where [Dickens]({{ site.baseurl }}/dickens) was eloquent on the subject of the Dadd parricide, showing us the place where the body was found, with many startling and interesting details of the discovery.’[^ref8]  
+[Dickens]({{ site.baseurl }}/dickens/dickens-biography/) was among those who remained fascinated by the case. The artist W. P. Frith told William R. Hughes that on one occasion he went with [Dickens]({{ site.baseurl }}/dickens/dickens-biography/)  and Georgina Hogarth to the [Leather Bottle Inn]({{ site.baseurl }}/dickens/pickwick-papers-leather-bottle), ‘where [Dickens]({{ site.baseurl }}/dickens/dickens-biography/) was eloquent on the subject of the Dadd parricide, showing us the place where the body was found, with many startling and interesting details of the discovery.’[^ref8]  
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/5aae08bd-3755-49e9-b144-25809d990abe.jpg" aspect="1.5" caption="Leather Bottle Inn" attribution="Benjamin Mortley" %}
 
@@ -53,10 +53,10 @@ Dadd died in Broadmoor, having spent the vast proportion of his adult life in me
 
 Allderidge, Patricia H. ‘Dadd, Richard (1817-1886). Oxford Dictionary of National Biography, 2004. https://doi.org/10.1093/ref:odnb/37337   
 Dadd, Stephen. Letter to David Roberts. 3 September 1843. Bethlem Museum of the Mind. PPJ-05 Series Box Number G5-4.    
-‘Dreadful Murder at Cobham Park’. Standard. 1 September 1843. [British Library Newspapers](link.gale.com/apps/doc/R3212181159/BNCN?u=ccc_uni&sid=bookmark-BNCN&xid=af98cdb3). Accessed 24 November 2021.   
+‘Dreadful Murder at Cobham Park’. Standard. 1 September 1843. [British Library Newspapers](https://link.gale.com/apps/doc/R3212181159/BNCN?u=ccc_uni&sid=bookmark-BNCN&xid=af98cdb3). Accessed 24 November 2021.   
 Hughes, William R. A Week’s Tramp in Dickens Land. London: Chapman and Hall, 1893. First published 1891.   
-‘The Murder at Cobham.’ Morning Chronicle. 2 September 1843. [British Library Newspapers](link.gale.com/apps/doc/BA3207656880/BNCN?u=ccc_uni&sid=bookmark-BNCN&xid=452e85d8). Accessed 24 Nov. 2021.   
-  ‘Richard Dadd, the Parricide’. Standard. 30 July 1844. [British Library Newspapers](link.gale.com/apps/doc/R3212190290/BNCN?u=ccc_uni&sid=bookmark-BNCN&xid=c1b39431). Accessed 24 Nov. 2021.
+‘The Murder at Cobham.’ Morning Chronicle. 2 September 1843. [British Library Newspapers](https://link.gale.com/apps/doc/BA3207656880/BNCN?u=ccc_uni&sid=bookmark-BNCN&xid=452e85d8). Accessed 24 Nov. 2021.   
+  ‘Richard Dadd, the Parricide’. Standard. 30 July 1844. [British Library Newspapers](https://link.gale.com/apps/doc/R3212190290/BNCN?u=ccc_uni&sid=bookmark-BNCN&xid=c1b39431). Accessed 24 Nov. 2021.
 
 ### References
 

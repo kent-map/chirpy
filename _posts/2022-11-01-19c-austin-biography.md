@@ -36,7 +36,7 @@ Austin and his wife had lived here since their marriage in 1867, entertaining gu
 
 In February 1896 the paper offered a prize ‘to the reader who will send the best reason for appointing Mr Alfred Austin to the office of Poet Laureate’, a feat it considered the more difficult because ‘A poet ought to be able to write poetry, and poetry is not necessarily all drivel.’[^ref8]
 <br><br>
-Poignantly at his death Austin’s own library was found to include works by much greater authors, including [Dickens]({{ site.baseurl }}/dickens), [Christina Rossetti]({{ site.baseurl }}/19c/19c-rossetti-biography) and Tennyson.
+Poignantly at his death Austin’s own library was found to include works by much greater authors, including [Dickens]({{ site.baseurl }}/dickens/dickens-biography/), [Christina Rossetti]({{ site.baseurl }}/19c/19c-rossetti-biography) and Tennyson.
 
 {% include embed/image.html src="wc:Alfred_Austin_on_Paddy.jpg" aspect="1.417" caption="Alfred Austin on Paddy" %}
 

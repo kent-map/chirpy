@@ -11,7 +11,7 @@ published: true
 toc: false  
 ---
 
-Mary Cowden Clarke (née Novello) (1809-1898), author and Shakespeare scholar, was the eldest daughter of musician Vincent Novello and Mary Hehl. Her parents were friends with the poets Charles and Mary Lamb, Leigh Hunt, Shelley and [John Keats]({{ site.baseurl }}/19c-keats-margate/), and Mary recalls watching in awe as Keats listened attentively to her father playing the organ. The family, although living in London, sought “healthful changes” by visiting the seaside.[^ref1] Mary visited Kent on at least three occasions which she describes in her autobiography _My Long Life_.
+Mary Cowden Clarke (née Novello) (1809-1898), author and Shakespeare scholar, was the eldest daughter of musician Vincent Novello and Mary Hehl. Her parents were friends with the poets Charles and Mary Lamb, Leigh Hunt, Shelley and [John Keats]({{ site.baseurl }}/19c/19c-keats-margate/), and Mary recalls watching in awe as Keats listened attentively to her father playing the organ. The family, although living in London, sought “healthful changes” by visiting the seaside.[^ref1] Mary visited Kent on at least three occasions which she describes in her autobiography _My Long Life_.
 
 {% include embed/image.html src="wc:Mary_Victoria_Cowden_Clarke_%28nee_Novello%29%2C_ca._1870s.jpg" aspect="0.646" caption="Mary Victoria Cowden Clarke" %}
 
@@ -41,13 +41,13 @@ However, not all Mary’s recollections of Kent are tinged by transport delays a
 
 {% include embed/map.html center="Q936183" zoom="13" markers="Q936183" allmaps="4478e36824ad9d1a~Greenwood 1829" %}
 
-Mary married childhood friend Charles Cowden Clarke, who was also a Shakespearian scholar. Charles, whose father had taught [John Keats]({{ site.baseurl }}/19c-keats-margate/), spent some of his youth in Kent after his father's retirement. Charles recalled bumping into Samuel Taylor Coleridge on the East Cliff at [Ramsgate](https://kent-maps.online/19c/19c-ramsgate/), who for an hour and a half 'gave utterance to some of the grandest thoughts [Clarke] ever heard from the mouth of man'.[^ref5] 
+Mary married childhood friend Charles Cowden Clarke, who was also a Shakespearian scholar. Charles, whose father had taught [John Keats]({{ site.baseurl }}/19c/19c-keats-margate/), spent some of his youth in Kent after his father's retirement. Charles recalled bumping into Samuel Taylor Coleridge on the East Cliff at [Ramsgate](/19c/19c-ramsgate/), who for an hour and a half 'gave utterance to some of the grandest thoughts [Clarke] ever heard from the mouth of man'.[^ref5] 
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/47ed345c-3d26-4e7f-a46e-3bdc267e68f4.jpg" aspect="1.539" caption="Ramsgate, East Cliff Promenade" attribution="Kent Maps Online Collection" %}
 
 {% include embed/map.html center="Q736439" zoom="13" markers="Q736439" allmaps="4478e36824ad9d1a~Greenwood 1829" %}
 
-As a result of her love of Shakespeare, Mary convinced [Charles Dickens]({{ site.baseurl }}/dickens/) to allow her to play 'Mistress Quickly' in his amateur company performance of 'The Merry Wives of Windsor' at the Haymarket, on 15 May 1848.
+As a result of her love of Shakespeare, Mary convinced [Charles Dickens]({{ site.baseurl }}/dickens/dickens-biography/) to allow her to play 'Mistress Quickly' in his amateur company performance of 'The Merry Wives of Windsor' at the Haymarket, on 15 May 1848.
 
 {% include embed/image.html src="wc:Falstaff_and_Mistress_Quickly_Francis_Philip_Stephanoff.jpeg" aspect="1.396" caption="Falstaff and Mistress Quickly c. 1840" %}
 

@@ -24,7 +24,7 @@ _The night was a nightmare… Four murderous motors, their livid headlamps level
 
 {% include embed/map.html center="Q614560" zoom="15" markers="Q614560" allmaps="6215fa6c47c47347~Bartholomew Kent 1904" %}
 
-[Christopher St John](20c/20c-st-john-biography) wrote, _‘The first funeral wreath was brought from Tenterden by a chauffeur who had often driven the car Ellen Terry hired… And soon that bright wreath was joined by others. From North and South, from East and West they came, until all the gardens of England seemed to be massed on the lawn outside Ellen Terry’s house.’_[^ref2]    
+[Christopher St John](/20c/20c-st-john-biography/) wrote, _‘The first funeral wreath was brought from Tenterden by a chauffeur who had often driven the car Ellen Terry hired… And soon that bright wreath was joined by others. From North and South, from East and West they came, until all the gardens of England seemed to be massed on the lawn outside Ellen Terry’s house.’_[^ref2]    
 _‘That was not the only strange sight in Smallhythe on …the day of Ellen Terry’s funeral. The road for miles was packed with cars, moving as slowly as in a busy street in a great city. On the grass bank skirting the 100 yards of road between the house and the church were clustered groups of photographers…’_[^ref3] 
 
 {% include embed/map.html center="Q614560" zoom="15" markers="Q614560" allmaps="6215fa6c47c47347~Bartholomew Kent 1904" %}

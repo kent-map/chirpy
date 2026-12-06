@@ -13,7 +13,7 @@ image: https://upload.wikimedia.org/wikipedia/commons/e/e6/Dunkirk_1940_HU1137.j
 
 My father Harry Charles Neil Maxwell Oulton was born in Dublin on 11 February 1919, to Anglo-Irish parents. Both he and his brother Antony Derek Maxwell Oulton (b. 14 October 1927) attended Matfield Grange prep school near Tunbridge Wells. 
 <br><br>
-The school was run by Charles Perkin (CAP), brother in law of the boys’ maternal uncle Joseph Maxwell. Joe’s wife Dodie ‘remembered dancing with the writer [Siegfried Sassoon](//20c/20c-sassoon-biography/) who lived in a neighbouring village, in the days when the matrons sitting round the floor considered that it was “fast” to reverse in the waltz.’[^ref1] Harry sent a postcard to his mother on his arrival in 1926, enthusing about his new environment. ‘School is lovly’ [sic] he wrote, ‘My desk is one of the double ones.’[^ref2]
+The school was run by Charles Perkin (CAP), brother in law of the boys’ maternal uncle Joseph Maxwell. Joe’s wife Dodie ‘remembered dancing with the writer [Siegfried Sassoon](/20c/20c-sassoon-biography/) who lived in a neighbouring village, in the days when the matrons sitting round the floor considered that it was “fast” to reverse in the waltz.’[^ref1] Harry sent a postcard to his mother on his arrival in 1926, enthusing about his new environment. ‘School is lovly’ [sic] he wrote, ‘My desk is one of the double ones.’[^ref2]
 <br><br>
 In 1935 Derek too went to Matfield Grange.[^ref3] His parents brought him over from Egypt, where the family were now living, and he remembered a summer holiday in this year, ‘at a farm house near [Canterbury](/canterbury/20c-canterbury-overview) called [Paramour Grange](https://thehistorypress.co.uk/article/house-histories-paramour-grange/), which led to my very moral mother getting startled comments from her friends. It was there, in the little Kent village of Ash, that she bought me my first bicycle’.[^ref4]
 <br>
@@ -44,7 +44,7 @@ Neither of the brothers lived in Kent again, although my mother tells me that Ha
 ‘3,930 Adventurous Miles by Midget Plane. S. G. Official’s 50 Landings on Sudan Flight.’ _Sudan Star_. 2 November 1949. 1.   
 Author unknown. ‘Force landed his way to the Sudan in “Tipsy” plane.’ Unidentified newspaper clipping. Khartoum. November [1949].    
 [‘Desert Rats’](http://www.desertrats.org.uk/WarDiaries/G_Battery/index.htm)    
-The evacuation from Dunkirk and the processing of the returned soldiers. [Includes footage of HMS [Winchelsea]( <iframe src="https://www.iwm.org.uk/embed/?id=1060020101&media_id=612451" height="430" width="480" frameborder="no" scrolling="no"></iframe>)]. IWM (ADM 417).   
+The evacuation from Dunkirk and the processing of the returned soldiers. [Includes footage of HMS [Winchelsea](https://www.iwm.org.uk/embed/?id=1060020101&media_id=612451)]. IWM (ADM 417).   
 Goodall, Robert to Derek Oulton. 23 May 1963. Family archive.   
 Legg, Thomas. ‘Oulton, Sir (Antony) Derek Maxwell (1927–2016), civil servant.’ _Oxford Dictionary of National Biography_.  9 January 2020. Oxford University Press.    
 ‘Maxwell, Surgeon Rear-Adm. Joseph Archibald, (1890–12 July 1980).’ _Who’s Who and Who Was Who_. Oxford: University Press, 1 December 2007.   

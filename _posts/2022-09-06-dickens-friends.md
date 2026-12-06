@@ -13,7 +13,7 @@ toc: false
 
 The study at [Gad’s Hill]({{ site.baseurl }}/dickens/dickens-gads-hill) still features a wall of Dickens’s famous fake books. But his own visitors’ book would have included genuine contributions by some of the most famous figures of the nineteenth century.
 <br><br>
-Gad’s caught the imagination of writers from Dickens’s friend and biographer John Forster to controversial journalist and novelist [Eliza Lynn Linton]({{ site.baseurl }}/19c/19c-lynn-linton-biography) (who was never asked to visit after selling the house to [Dickens]({{ site.baseurl }}/dickens) in the first place). The American poet Henry Wadsworth Longfellow ‘traded amicable visits’[^ref1]  with Dickens; [Hans Christian Andersen]({{ site.baseurl }}/19c/19c-christian-andersen) whose five week stay ‘seemed to the family AGES’,[^ref2]  described the countryside as ‘Danish scenery, but richer and more highly cultivated’.[^ref3]
+Gad’s caught the imagination of writers from Dickens’s friend and biographer John Forster to controversial journalist and novelist [Eliza Lynn Linton]({{ site.baseurl }}/19c/19c-lynn-linton-biography) (who was never asked to visit after selling the house to [Dickens]({{ site.baseurl }}/dickens/dickens-biography/) in the first place). The American poet Henry Wadsworth Longfellow ‘traded amicable visits’[^ref1]  with Dickens; [Hans Christian Andersen]({{ site.baseurl }}/19c/19c-christian-andersen) whose five week stay ‘seemed to the family AGES’,[^ref2]  described the countryside as ‘Danish scenery, but richer and more highly cultivated’.[^ref3]
 
 {% include embed/image.html src="wc:Engraving_of_Dickens_at_Gad%27s_Hill%2C_Samuel_Hollyer.png" aspect="1.454" caption="Engraving of Dickens at Gad's Hill" %}
 

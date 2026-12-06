@@ -15,7 +15,7 @@ toc: false
 Early in 1922, Nesbit was confronted with the harsh reality that her income from writing was dwindling. Although she sought other sources of income, even selling vegetables, eggs and flowers to her neighbours, she was unable to generate enough revenue to keep her family and maintain Well Hall, her sprawling rented home in [Eltham](Q2057625). She had grown disillusioned with the encroaching suburbs too. In _Wings and the Child_, her non-fiction manual for a happy childhood, she described how the wild and lovely spot she had moved to as the last century was ending had changed over time: 
 
 Once the road from Eltham to [Woolwich](Q1006232) was a grassy lane with hedges and big trees in the hedges, and wild pinks and Bethlehem stars, and ragged robin and campion. Now the trees are cut down and there are no more flowers. It is asphalt all the way, and here and there seats divided by iron rods so that tired tramps should not sleep on them.
-Accompanied by Tommy Tucker, her second husband, she moved to a quirky new home in [Romney Marsh]({{ site.baseurl }}/placesqz/romney-overview) on the south-east coast. 
+Accompanied by Tommy Tucker, her second husband, she moved to a quirky new home in [Romney Marsh]({{ site.baseurl }}/landscape/romney-writers/) on the south-east coast. 
 
 {% include embed/image.html src="wc:St_Mary%27s_Bay_-_1984_-_geograph.org.uk_-_2368859.jpg" aspect="1.501" caption="St Mary's Bay - 1984" %}
 

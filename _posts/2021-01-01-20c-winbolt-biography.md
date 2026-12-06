@@ -48,7 +48,7 @@ On Monday 25th August 1924, nearly a thousand people visited the site, each payi
 
 {% include embed/map.html center="Q375314" zoom="10" markers="Q375314" allmaps="e2c6c2d2160a2c8b~Kent Road Map" %}
 
-Frank Fletcher, President of the Rotary Club, enthusiastically described Winbolt as having 'done Folkestone a signal service in bringing the town before the reading public.'[^ref5]  Reports about the excavations had been widely reported in the British press  - _The Graphic_ gave a whole page to the story, including illustrations - and the townsfolk must have been eager for an influx of visitors.[^ref6]  The [first world war](20c/20c-folkestone-ww1/) had impacted the popularity of the town - the smart set who had filled the hotels had moved on and it now attracted a more middle-class holiday-maker. Kentish seaside towns had to work hard to attract visitors.
+Frank Fletcher, President of the Rotary Club, enthusiastically described Winbolt as having 'done Folkestone a signal service in bringing the town before the reading public.'[^ref5]  Reports about the excavations had been widely reported in the British press  - _The Graphic_ gave a whole page to the story, including illustrations - and the townsfolk must have been eager for an influx of visitors.[^ref6]  The [first world war](/20c/20c-folkestone-ww1/) had impacted the popularity of the town - the smart set who had filled the hotels had moved on and it now attracted a more middle-class holiday-maker. Kentish seaside towns had to work hard to attract visitors.
 
 {% include embed/map.html center="Q107339143" zoom="13" markers="Q107339143" allmaps="e2c6c2d2160a2c8b~Kent Road Map" %}
 
@@ -70,7 +70,7 @@ The villa site continued to receive visitors over the next few years, enriching 
 
 {% include embed/map.html center="Q26627877" zoom="13" markers="Q26627877" allmaps="e2c6c2d2160a2c8b~Kent Road Map" %}
 
-Winbolt’s association with the county continued throughout the next decade. He wrote _Bell’s Pocket Guide to Kent_ (1930), which “the tourist will find … an invaluable ally in his enjoyment of this beautiful county”and the [_Penguin Guide to Kent, Surrey and Sussex_](https://www.bbc.co.uk/news/stories-42425157) in 1939.[^ref16]  He also presented a volume containing photographs and press cuttings about the dig to [Folkestone Library](19c/19c-folkestone-free-library/) in May 1934.[^ref17]  In his obituary in _The Times_, he was described as follows:   
+Winbolt’s association with the county continued throughout the next decade. He wrote _Bell’s Pocket Guide to Kent_ (1930), which “the tourist will find … an invaluable ally in his enjoyment of this beautiful county”and the [_Penguin Guide to Kent, Surrey and Sussex_](https://www.bbc.co.uk/news/stories-42425157) in 1939.[^ref16]  He also presented a volume containing photographs and press cuttings about the dig to [Folkestone Library](/19c/19c-folkestone-free-library/) in May 1934.[^ref17]  In his obituary in _The Times_, he was described as follows:   
 
 'His eye for scenery made him also the author of small but acceptable guides to the Thames and the Cotswold country and to Kent, and he contributed numerous articles to this journal'.[^ref18]  - 64 to be precise!    
 During his lifetime, S.E. Winbolt wrote and edited over 70 publications. His visit to Folkestone is only a small part of his archaeological and educational legacy, but an important one.

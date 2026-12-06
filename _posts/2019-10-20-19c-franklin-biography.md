@@ -55,8 +55,7 @@ In Greenhithe, Franklin is commemorated by a seventeenth-century pub re-named in
 
 ### Bibliography 
 
-[Sir John Franklin, Greenhithe](camra, 2019. whatpub.com. [Online]    
-Available at: https://whatpub.com/pubs/GRA/0248/sir-john-franklin-greenhithe) and [Pier, Hotel Greenhithe](https://whatpub.com/pubs/GRA/0161/pier-hotel-greenhithe) camra, 2019. [Accessed 20 October 2019].   
+[Sir John Franklin, Greenhithe](https://whatpub.com/pubs/GRA/0248/sir-john-franklin-greenhithe) and [Pier, Hotel Greenhithe](https://whatpub.com/pubs/GRA/0161/pier-hotel-greenhithe) camra, 2019. [Accessed 20 October 2019].   
 _Illustrated London News_, 1845. [Departure of the 'Erebus' and 'Terror' on the Arctic Expedition.] B [Online]   
 Available at: British Newspaper Aarchive. [Accessed 18 October 2019].   
 Lady Franklin, J. & Rawnsley, W. _The Life, Diaries and Correspondence of Jane Lady Franklin 1792-1875._ Cambridge Library Edition ed. Cambridge: Cambridge University Press, 2014.   

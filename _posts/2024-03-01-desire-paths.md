@@ -52,7 +52,7 @@ To create your own desire path walk, you can find one local to you or start here
 
 {% include embed/image.html src="wc:Monastery_Street%2C_Canterbury_-_geograph.org.uk_-_4472902.jpg" aspect="1.333" caption="Monastery Street, Canterbury" %}
 
-If you’re on the High Street, you can pass the [Cathedral]({{ site.baseurl }}/pages/canterbury-cathedral-now-and-then) and walk towards Abbots Mill Garden or Westgate Gardens if you’d rather go further. Around these areas, you’ll be sure to find another desire path to continue your journey. 
+If you’re on the High Street, you can pass the [Cathedral](https://dofe.kent-maps.online/pages/canterbury-cathedral-now-and-then) and walk towards Abbots Mill Garden or Westgate Gardens if you’d rather go further. Around these areas, you’ll be sure to find another desire path to continue your journey. 
 
 Once you’ve found one, consider whether the path has changed the architecture. Is it a newer trail of scuffed-up dirt, or is it a cemented path over what once would have been one? Can you tell if pedestrians still walk across it?
 

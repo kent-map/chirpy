@@ -20,7 +20,7 @@ As schools were closed down in the worst affected areas, students from the [Simo
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/bf43a613-500a-415a-83d8-acef046c222d.jpg" aspect="1.52" caption="Schools Closed sign" attribution="Photographer unknown" %}
 
-It was not just Canterbury that was affected by the floods. The rain ‘caused floods and havoc in all the low-lying districts of Kent, while Thursday night’s storm did enormous damage in places including Chartham, [Wye](Q590063), [Maidstone](Q213180) and [Ashford](Q725261). In [Romney Marsh](https://www.kent-maps.online/landscape/romney-writers) scores of sheep were drowned. [Seaside towns]({{ site.baseurl }}/seascape) were also badly hit: relief parties in Folkestone were up to their necks in water; Farthingale Farm near Dover was ‘like a huge lake’; and [Herne Bay](Q929286) suffered serious damage to the Parade.  
+It was not just Canterbury that was affected by the floods. The rain ‘caused floods and havoc in all the low-lying districts of Kent, while Thursday night’s storm did enormous damage in places including Chartham, [Wye](Q590063), [Maidstone](Q213180) and [Ashford](Q725261). In [Romney Marsh](/landscape/romney-writers/) scores of sheep were drowned. [Seaside towns]({{ site.baseurl }}/tags/coast-sea/) were also badly hit: relief parties in Folkestone were up to their necks in water; Farthingale Farm near Dover was ‘like a huge lake’; and [Herne Bay](Q929286) suffered serious damage to the Parade.  
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/b509124b-447a-48a4-b718-bc40372c947a.jpg" aspect="1.534" caption="Floods at Fordwich" attribution="Horace Spence Collection" %}
 

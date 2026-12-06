@@ -35,7 +35,7 @@ Charles Dickens’s first serial novel, _The Pickwick Papers_ is preoccupied wit
 
 {% include embed/map.html center="Q4973747" zoom="13" markers="Q4973747" allmaps="4478e36824ad9d1a~Greenwood 1829" %}
 
-Whilst [Dickens’s](dickens-biography) attachment to [Gad’s Hill Place]({{ site.baseurl }}/dickens/dickens-gads-hill) would result in many unequivocally fond representations of Kent in his later career, in _Pickwick_ his engagement with Kentish geographies, inhabitants and stereotypes is more variable. Both Dickens and his characters alternate between a genuine if snobbish admiration of Kent’s picturesque history and a savage satire of its inhabitants.
+Whilst [Dickens’s](/dickens/dickens-biography/) attachment to [Gad’s Hill Place]({{ site.baseurl }}/dickens/dickens-gads-hill) would result in many unequivocally fond representations of Kent in his later career, in _Pickwick_ his engagement with Kentish geographies, inhabitants and stereotypes is more variable. Both Dickens and his characters alternate between a genuine if snobbish admiration of Kent’s picturesque history and a savage satire of its inhabitants.
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/5c3cfffa-911e-44cf-ab35-28b94bf80418.jpg" aspect="1.5" caption="Gad's Hill" attribution="Benjamin Mortley" %}
 

@@ -37,7 +37,7 @@ The Russell family moved to London, where Henry studied music in Seven dials for
 
 At the age of twelve, Russell travelled to Italy to study at the Bologna Conservatory where he met Rossini, Donizetti and Bellini. He then went to Paris and at the age of 20 sought his fortune in Toronto but struggled to find work. Moving on to New York, he debuted at Mitchell’s Olympic theatre. He describes this time as one of “jealousy and opposition” and he decided to abandon this work to concentrate on composing ballads.[^ref15] 
 
-On returning to London, he took up a post as chorus master at the King’s Theatre[^ref16], where productions of Rossini's 'Trancredi', 'L'assedio di Corinto', Otello  and Donizetti’s 'Marino Faliero' were performed. It was at this time that he married a Quaker, Isabella Lloyd, from the Lloyd banking family, with whom he had at least six children, including the novelist William Clark Russell (1844–1911), who later lived in [Ramsgate]({{ site.baseurl }}/19c/19c-ramsgate) and [Deal]({{ site.baseurl }}/seascape/deal).[^ref17]
+On returning to London, he took up a post as chorus master at the King’s Theatre[^ref16], where productions of Rossini's 'Trancredi', 'L'assedio di Corinto', Otello  and Donizetti’s 'Marino Faliero' were performed. It was at this time that he married a Quaker, Isabella Lloyd, from the Lloyd banking family, with whom he had at least six children, including the novelist William Clark Russell (1844–1911), who later lived in [Ramsgate]({{ site.baseurl }}/19c/19c-ramsgate) and [Deal]({{ site.baseurl }}/placesad/deal/).[^ref17]
 
 {% include embed/image.html src="wc:Henry_Russell_LCCN2003655318.jpg" aspect="0.675" caption="Henry Russell" %}
 
@@ -47,7 +47,7 @@ Russell composed between 600-800 songs, many tackling social injustice including
 
 Russell moved with his family to Boulogne in 1857 where he acted as a moneylender and bill broker.[^ref21] On the death of his wife in 1887, Russell aged 75, married his mistress, Hannah de Lara, with whom he already had two teenage sons. He died in 1900 at his home in Maida Vale and is buried in Kensal Green Cemetery. His gravestone is shaped like an arm chair in tribute to one of his songs. His obituary states that 'Henry Russell was fortunate in having for his collaborators such writers as Eliza Cook, [Charles Dickens]({{ site.baseurl }}/dickens/dickens-biography), [Thackeray]({{ site.baseurl }}/19c/19c-thackeray-biography), Longfellow, Tennyson, Dr Mackay and others, whose compositions went far towards helping him to achieve his reputation as a story-teller in song.'[^ref22] 
 
-Russell is rememberd today as the man who wrote the music for Epes Sargent’s poem ‘A life on the Ocean Wave’, and as a result is considered an important figure in American popular song tradition. The song was adopted as the [regimental march](https://youtu.be/wgr7RWyDp-E) of the British Royal Marines in 1889, whose school of music was based at [Deal]({{ site.baseurl }}/seascape/deal) until 1996.
+Russell is rememberd today as the man who wrote the music for Epes Sargent’s poem ‘A life on the Ocean Wave’, and as a result is considered an important figure in American popular song tradition. The song was adopted as the [regimental march](https://youtu.be/wgr7RWyDp-E) of the British Royal Marines in 1889, whose school of music was based at [Deal]({{ site.baseurl }}/placesad/deal/) until 1996.
 
 This article was published: 26 June 2022.
 

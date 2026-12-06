@@ -54,7 +54,7 @@ Throughout her time in Beltinge, Mary was writing and publishing as well as supp
 
 {% include embed/map.html center="Q4884748" zoom="15" markers="Q4884748" allmaps="542e2ed0e875aeb4~OS East Kent 1945" %}
 
-At some time in late 1916 or early 1917, Mary left Herne Bay for Wellingborough and in 1920 she advertised her bungalow in Beltinge to let. Six years later she was to influence the young [H. E. Bates](20c/20c-bates-biography), who became a noted Kent author, whilst he was working as a journalist on the _Kettering Reminder_. Mary Pendered was to remain in Northamptonshire where she continued writing until her death in 1940.  She made no mention of her life in Kent in later interviews, nor her suffrage work. Her novels, of which there were around 20, like her time in Kent, are now largely forgotten, as is the cigarette-smoking, fun-loving woman who brought so much cheer to those who knew her.
+At some time in late 1916 or early 1917, Mary left Herne Bay for Wellingborough and in 1920 she advertised her bungalow in Beltinge to let. Six years later she was to influence the young [H. E. Bates](/20c/20c-bates-biography/), who became a noted Kent author, whilst he was working as a journalist on the _Kettering Reminder_. Mary Pendered was to remain in Northamptonshire where she continued writing until her death in 1940.  She made no mention of her life in Kent in later interviews, nor her suffrage work. Her novels, of which there were around 20, like her time in Kent, are now largely forgotten, as is the cigarette-smoking, fun-loving woman who brought so much cheer to those who knew her.
 
 {% include embed/map.html center="Q4884748" zoom="15" markers="Q4884748" allmaps="542e2ed0e875aeb4~OS East Kent 1945" %}
 

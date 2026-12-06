@@ -17,7 +17,7 @@ toc: false
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/images/main/20c/Gladys_Waterer__1.jpg" aspect="1.269" caption="Gladys Waterer, as Mrs Squeers, Dickens Festival 1939" %}
 
-Gladys Waterer was best known in her lifetime as a dramatist and leading light of the [Broadstairs]({{ site.baseurl }}/dickens/broadstairs) branch of the Dickens Fellowship from its inauguration in 1837. Her parents Clarence and Emmeline Waterer were from Surrey, where they had married in 1884. Gladys was born in Addlestone on 17 March 1885, around two years before her brother Clarence. By 1901 the family was living at 35 Northdown Avenue in [Margate](Q618045). 
+Gladys Waterer was best known in her lifetime as a dramatist and leading light of the [Broadstairs]({{ site.baseurl }}/dickens/broadstairs-19th-century/) branch of the Dickens Fellowship from its inauguration in 1837. Her parents Clarence and Emmeline Waterer were from Surrey, where they had married in 1884. Gladys was born in Addlestone on 17 March 1885, around two years before her brother Clarence. By 1901 the family was living at 35 Northdown Avenue in [Margate](Q618045). 
 
 {% include embed/image.html src="wc:Broadstairs_bandstand_performance_-_geograph.org.uk_-_2053865.jpg" aspect="1.5" caption="Broadstairs" %}
 

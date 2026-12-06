@@ -77,7 +77,7 @@ You can hear Professor Max Saunders talking about Alfred Cohen on the Kent Maps 
 
 ### Bibliography
 
-[Alfred Cohen Art Foundation](www.alfredcohen.org)    
+[Alfred Cohen Art Foundation](https://www.alfredcohen.org)    
 [Alfred Cohen](https://en.wikipedia.org/wiki/Alfred_Cohen)    
 [Benuri Collection](https://alfredcohen.benuricollection.org.uk)    
 [Alfred Cohen Painter](https://blogs.kcl.ac.uk/maxsaunders/alfred-cohen-painter-1920-2001/)  

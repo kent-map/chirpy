@@ -49,7 +49,7 @@ The Kent hops-picking tradition constitutes a major setting in Winspear’s _An 
 
 {% include embed/map.html center="Q7416406" zoom="12" markers="Q7416406" allmaps="3cec6f180298eeb9~Mudge 1801" %}
 
-In her rural communities, Winspear learned to be independent at an early age. In addition to fruit-picking and farm chores as a child, she “continued working on farms throughout [her] school days”, and, as a teenager, took on a wide variety of jobs.[^ref12] One of these was dish-washing at the [Star and Eagle Hotel and Restaurant](www.starandeagle.com) in Goudhurst, which dates from 1400, is still in operation, and serves an excellent lunch!  
+In her rural communities, Winspear learned to be independent at an early age. In addition to fruit-picking and farm chores as a child, she “continued working on farms throughout [her] school days”, and, as a teenager, took on a wide variety of jobs.[^ref12] One of these was dish-washing at the [Star and Eagle Hotel and Restaurant](https://www.starandeagle.com) in Goudhurst, which dates from 1400, is still in operation, and serves an excellent lunch!  
 
 {% include embed/image.html src="wc:The_Star_and_Eagle%2C_Goudhurst_-_geograph.org.uk_-_2648636.jpg" aspect="1.508" caption="The Star and Eagle, Goudhurst" %}
 
