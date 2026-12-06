@@ -6,6 +6,18 @@
 - type: twitter
   icon: "fa-brands fa-x-twitter"
 
+- type: bluesky
+  icon: "fa-brands fa-bluesky"
+  url: "https://bsky.app/profile/kentmapsonline.bsky.social"
+
+- type: instagram
+  icon: "fa-brands fa-instagram"
+  url: "https://www.instagram.com/kentmapsonline1/"
+
+- type: youtube
+  icon: "fa-brands fa-youtube"
+  url: "https://www.youtube.com/@kentmapsonline2161"
+
 - type: email
   icon: "fas fa-envelope"
   noblank: true # open link in current tab
