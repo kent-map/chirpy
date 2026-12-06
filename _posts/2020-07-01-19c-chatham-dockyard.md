@@ -6,6 +6,12 @@ date: 2020-07-01
 categories: [ 19c ]
 tags: [ Work & industry, Coast & sea, Buildings & architecture, Culture & society, Conflict & war ]
 image: https://upload.wikimedia.org/wikipedia/commons/8/8d/The_Medway%2C_Chatham%2C_England-LCCN2002711859.jpg
+hero: true
+hero_order: 4
+hero_caption: "The Medway at Chatham, 1890s"
+hero_alt: "Sailing barges and rowing boats on the River Medway in front of the Chatham waterfront"
+hero_credit: "Photochrom print, Library of Congress · Public domain"
+hero_position: "center 60%"
 permalink: /19c/19c-chatham-dockyard/
 published: true
 toc: false  

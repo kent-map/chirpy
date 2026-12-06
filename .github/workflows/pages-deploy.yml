@@ -174,10 +174,11 @@ jobs:
       - name: Check built HTML (shorthand links, metadata, sitemap, robots.txt)
         run: bundle exec ruby tools/check_built_html.rb "_site${{ steps.pages.outputs.base_path }}"
 
-      - name: Unit tests (author list, 404 redirect)
+      - name: Unit tests (author list, 404 redirect, home page slideshow)
         run: |
           ruby tools/test_author_list.rb
           SITE_DIR="_site${{ steps.pages.outputs.base_path }}" node --test tools/test_redirect_404.mjs
+          SITE_DIR="_site${{ steps.pages.outputs.base_path }}" node --test tools/test_hero_slideshow.mjs
 
       - name: Enforce deployment size budget
         run: ruby tools/check_deployment_size.rb "_site${{ steps.pages.outputs.base_path }}" 900000000

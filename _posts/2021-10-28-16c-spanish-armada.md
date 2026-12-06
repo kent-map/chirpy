@@ -6,6 +6,11 @@ date: 2021-10-28
 categories: [ 16c ]
 tags: [ Conflict & war, Coast & sea, Towns & cities, Maps & place-making ]
 image: https://upload.wikimedia.org/wikipedia/commons/0/08/La_batalla_de_Gravelinas%2C_por_Nicholas_Hilliard.jpg
+hero: true
+hero_order: 1
+hero_caption: "The Spanish Armada, early 17th-century painting"
+hero_alt: "English and Spanish sailing ships in battle under a stormy sky"
+hero_credit: "Society of Apothecaries, London · Public domain"
 permalink: /16c/16c-spanish-armada/
 published: true
 toc: false  

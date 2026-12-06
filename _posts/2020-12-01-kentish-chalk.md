@@ -6,6 +6,12 @@ date: 2020-12-01
 categories: [ landscape ]
 tags: [ Nature & environment, Coast & sea, Science & ideas, Literary places, Texts & genres ]
 image: https://upload.wikimedia.org/wikipedia/commons/7/79/Anon_-_Coastal_Landscape_near_Dover_-_12018.jpg
+hero: true
+hero_order: 3
+hero_caption: "Coastal landscape near Dover, about 1810"
+hero_alt: "White chalk cliffs above a rough sea and a shingle beach"
+hero_credit: "Anonymous watercolour · Public domain"
+hero_position: "center 55%"
 permalink: /landscape/kentish-chalk/
 published: true
 toc: false  

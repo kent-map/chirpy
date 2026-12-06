@@ -6,6 +6,12 @@ date: 2024-03-01
 categories: [ dickens ]
 tags: [ Literary places, Texts & genres, Travel & mobility, Maps & place-making ]
 image: https://upload.wikimedia.org/wikipedia/commons/b/ba/Edward_Dayes_-_Rochester_-_Google_Art_Project.jpg
+hero: true
+hero_order: 2
+hero_caption: "Rochester, watercolour by Edward Dayes, 1799"
+hero_alt: "Rochester castle and bridge across the Medway in golden light, with two figures resting on a bank in the foreground"
+hero_credit: "Google Art Project · Public domain"
+hero_position: "center 60%"
 permalink: /dickens/edwin-drood-curated-walk/
 published: true
 toc: false  
