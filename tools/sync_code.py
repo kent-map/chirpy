@@ -81,6 +81,7 @@ FILES_TO_SYNC = (
     "_includes/redirect-404.html",
     "_includes/seo-metadata.html",
     "_layouts/admin.html",
+    "_layouts/category.html",
     "_layouts/examples.html",
     "_layouts/home.html",
     "_layouts/post.html",
