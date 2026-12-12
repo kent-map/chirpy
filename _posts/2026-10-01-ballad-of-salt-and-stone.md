@@ -34,6 +34,6 @@ Listen to the ballad here.
 
 You can read more about the project funded by The National Lottery Heritage Fund - Salt and Stone [here](https://www.digitaldrama.org/project/salt-and-stone/)
 
-![The National Lottery Heritage Fund logo](heritage-fund-logo.svg)
+![The National Lottery Heritage Fund logo](heritage-fund-logo.png)
 
 Thanks to National Lottery players.
