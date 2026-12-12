@@ -12,7 +12,7 @@ permalink: /21c/21c-ballad-salt-stone
 media_subpath: /assets/posts/21c-ballad-salt-stone
 ---
 
-Kent has a long tradition of ballad-making, with songs and verses capturing the stories and voices of the county across generations. The Ballad of Salt and Stone has been written as part of a National Lottery Heritage funded project working with Sandwich and Deal Museums. Alison Ramsey and Kate Valentine from Digital Drama worked with local residents to preserve and share memories of life in these vibrant East Kent towns. Together the participants created a short film, featuring newly recorded oral histories and archival material from the museum collections. The project enabled participants to develop their reminiscence, story-telling and interpretation skills, fostering confidence and enhancing employability, whilst also preserving heritage. 
+Kent has a long tradition of ballad-making, with songs and verses capturing the stories and voices of the county across generations. The Ballad of Salt and Stone has been written as part of a project funded by The National Lottery Heritage Fund working with Sandwich and Deal Museums. Alison Ramsey and Kate Valentine from Digital Drama worked with local residents to preserve and share memories of life in these vibrant East Kent towns. Together the participants created a short film, featuring newly recorded oral histories and archival material from the museum collections. The project enabled participants to develop their reminiscence, story-telling and interpretation skills, fostering confidence and enhancing employability, whilst also preserving heritage. 
 
 {% include embed/vimeo.html
     vid="1233393789"
@@ -32,4 +32,8 @@ Listen to the ballad here.
 
 ### References
 
-You can read more about the National Lottery heritage funded project Salt and Stone [here](https://www.digitaldrama.org/project/salt-and-stone/)
+You can read more about the project funded by The National Lottery Heritage Fund - Salt and Stone [here](https://www.digitaldrama.org/project/salt-and-stone/)
+
+![The National Lottery Heritage Fund logo](heritage-fund-logo.svg)
+
+Thanks to National Lottery players.
