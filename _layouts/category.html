@@ -1,0 +1,51 @@
+---
+layout: page
+# The Category layout
+---
+
+{% include lang.html %}
+
+<div id="page-category">
+  <h1 class="ps-lg-2">
+    <i class="far fa-folder-open fa-fw text-muted"></i>
+    {{ page.title }}
+    <span class="lead text-muted ps-2">{{ page.posts | size }}</span>
+  </h1>
+
+  <div id="category-sort" class="btn-group btn-group-sm mb-2" hidden>
+    <button class="btn btn-outline-secondary active" data-sort="alpha">A–Z</button>
+    <button class="btn btn-outline-secondary" data-sort="alpha" data-reverse>Z–A</button>
+    <button class="btn btn-outline-secondary" data-sort="date">Newest first</button>
+    <button class="btn btn-outline-secondary" data-sort="date" data-reverse>Oldest first</button>
+  </div>
+
+  <ul class="content ps-0">
+    {% assign posts = page.posts | sort_natural: 'title' %}
+    {% for post in posts %}
+      <li class="d-flex justify-content-between px-md-3" data-date="{{ post.date | date: '%s' }}">
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <span class="dash flex-grow-1"></span>
+        {% include datetime.html date=post.date class='text-muted small text-nowrap' lang=lang %}
+      </li>
+    {% endfor %}
+  </ul>
+</div>
+
+<script>
+  {
+    const sort = document.getElementById('category-sort');
+    const list = document.querySelector('#page-category ul');
+    const key = (li) => li.querySelector('a').textContent.trim().replace(/^(a|an|the)\s+/i, '');
+    const alpha = [...list.children].sort((a, b) => key(a).localeCompare(key(b)));
+    list.append(...alpha);
+    const date = [...alpha].sort((a, b) => b.dataset.date - a.dataset.date);
+    sort.addEventListener('click', (e) => {
+      const mode = e.target.dataset.sort;
+      if (!mode) return;
+      const items = mode === 'date' ? date : alpha;
+      list.append(...('reverse' in e.target.dataset ? [...items].reverse() : items));
+      sort.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b === e.target));
+    });
+    sort.hidden = false;
+  }
+</script>
