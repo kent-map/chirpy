@@ -870,3 +870,8 @@ figure.iframe-wrapper img.embed-iframe-img {
   color: var(--text-muted-color, #6c757d);
 }
 .sk-header-attribution a { color: inherit; text-decoration: underline; }
+
+.img-link > img[src$=".svg"]:not([width]) {
+  width: 100vw;
+  max-width: 100%;
+}
