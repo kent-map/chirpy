@@ -65,9 +65,9 @@ It is possible that it was Henrietta whose nerves were frayed, rather than those
 {% include embed/map.html center="Q865021" zoom="12" markers="Q865021" allmaps="9537d136c6cd0dac~Kent Railway Map" %}
 
 The stay in Birchington stretched into the autumn. In late September 1893, Henrietta was still enjoying the 'bracing air of Birchington' missing the Institute of Journalists’s conference week in London, Her husband Arthur attended, which seems at odds with the image that Stannard has portrayed to the public of her ailing husband.[^ref25] Against this backdrop of financial losses and illness, Henrietta was still working as hard as ever. Her 1894 novel _A Blameless Woman_ was probably written this summer. In it, her heroine Margaret North spends time 'by the side of the sea' on her doctor’s orders where 'it was very quiet and very delightful. They had no trouble, no worry, no anxiety, nothing to do but rest and regain their strength'[^ref26] This seems very different from Henrietta’s own experience. A description of her stay at Birchington the following summer, reveals that the author still kept up her busy schedule even whilst at the seaside:
-
+<br><br>
 'Mrs Stannard does not think it wise to remain in the same house the year round, even though it be delightfully situated in the suburbs, so when Spring comes the family migrate to Montague House, Birchington Bay where they have the benefit of sea air. Still at the seashore, she keeps up her work, disappearing regularly with her shorthand writer in the morning and keeping closed doors until work is finished, when she gives herself up to romping with the children or entertaining guests for there is nearly always someone staying at the house.'[^ref27] 
-
+<br><br>
 She employed two governesses to help with the children.
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/1488a0b4-bf41-44dd-8938-d70ecfd17ea4.jpg" aspect="0.563" caption="Montague House, Birchington" attribution="Michelle Crowther" %}
@@ -89,9 +89,9 @@ In February 1895, Stannard was on top form, enjoying her life in London. She was
 'The many admirers of Mrs Arthur Stannard may be interested in hearing that she is located at Montague House, Birchington on Sea, for the summer, having let her picturesque ivy-clad house at Merton Park. The severe strain of the popular novelist’s literary labours and the condition of her health render absolute quiet imperative, and by the doctor’s orders she will not appear at any social functions this season'.[^ref32]
 
 Henrietta was pregnant and may have been having a challenging first trimester. However despite 'doctor’s orders' she appeared at the Vagabond Club dinner 'just up from her house in Birchington-on-Sea' and looking 'remarkably well' two months later.[^ref33] The Vagabond dinner was attended by over 300 people including [Sarah Grand]({{ site.baseurl }}/19c/19c-grand-biography) and many other noted female authors. 
-
+<br><br>
 In _The Queen_ in November 1895, a reviewer praised Stannard for her novel _I married a wife_ saying:
-
+<br><br>
 'I am told that this is the first work she did at Birchington this year, when she was full of exhilaration and buoyancy at the thought that she had seen the last of depressing and much hated Merton'[^ref34]
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/a78455f0-f0a9-4503-9462-be94921420fa.jpg" aspect="1.776" caption="View from Montague House" %}
@@ -99,9 +99,9 @@ In _The Queen_ in November 1895, a reviewer praised Stannard for her novel _I ma
 {% include embed/map.html center="Q865021" zoom="12" markers="Q865021" allmaps="9537d136c6cd0dac~Kent Railway Map" %}
 
 The journalist and social reformer, Florence Fenwick Miller describes meeting Stannard in the summer of 1895:
-
+<br><br>
 'when I went to see her last summer, busy though she was, and herself in delicate health, she was preparing every day a rather elaborate infant’s food to send to keep the life in the wasting child of a poor woman in the village. The value of this food greatly depended on the trouble taken in blending the ingredients, and she would allow no other hands to prepare it, so long as the child’s life was in danger.'[^ref35]
-
+<br><br>
 After the birth of Olive Nancy On the 22 September 1895, Stannard was keen to return to London.  She had just completed _The Strange Story of My Life_ which she had dedicated to Nancy "who was born on the day on which this story was finished".[^ref36] 
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/baec0d65-caac-4d4b-a012-21cca9635219.jpg" aspect="2.219" caption="Montague House, Birchington" attribution="Michelle Crowther" %}
@@ -112,11 +112,9 @@ Stannard did not draw on the Kent landscape in her fiction. _The Strange Story o
 
 {% include embed/map.html center="Q618045" zoom="12" markers="Q618045" allmaps="9537d136c6cd0dac~Kent Railway Map" %}
 
-The Stannards did not visit Birchington after this, spending the next few years in Dieppe, a popular beach resort for English writers and artists, including Oscar Wilde and Arthur Symons. There would have been health as well as economic benefits to living in France and the Stannards, who were hit by the economic collapse of several publishers during the Boer War, diversified their business interests to include a toiletry range whilst living here. There is no evidence to suggest that they summered in Kent again. Henrietta died in 1911 and is described as "wife of Arthur Stannard" on her death certificate. His occupation is recorded as engineer, hers as novelist, journalist and business woman are not.
-
-This article was published: 23 November 2022.
-
 {% include embed/image.html src="wc:The_jetty%2C_Margate%2C_Kent%2C_England%2C_ca._1897.jpg" aspect="1.363" caption="The Jetty, Margate, Kent" %}
+
+The Stannards did not visit Birchington after this, spending the next few years in Dieppe, a popular beach resort for English writers and artists, including Oscar Wilde and Arthur Symons. There would have been health as well as economic benefits to living in France and the Stannards, who were hit by the economic collapse of several publishers during the Boer War, diversified their business interests to include a toiletry range whilst living here. There is no evidence to suggest that they summered in Kent again. Henrietta died in 1911 and is described as "wife of Arthur Stannard" on her death certificate. His occupation is recorded as engineer, hers as novelist, journalist and business woman are not.
 
 ### Bibliography
 
