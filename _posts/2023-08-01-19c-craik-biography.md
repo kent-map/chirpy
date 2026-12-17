@@ -5,7 +5,7 @@ author: Elizabeth Duffield-Fuller
 date: 2023-08-01
 categories: [ 19c ]
 tags: [ Authors, Buildings & architecture, Culture & society, Politics & reform ]
-image: https://raw.githubusercontent.com/kent-map/images/main/banners/19c.jpg
+image: https://upload.wikimedia.org/wikipedia/commons/8/86/Former_Bromley_Town_Hall_before_1914.jpg
 permalink: /19c/19c-craik-biography/
 published: true
 toc: false  
