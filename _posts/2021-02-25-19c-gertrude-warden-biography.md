@@ -5,7 +5,7 @@ author: Michelle Crowther
 date: 2021-02-25
 categories: [ 19c ]
 tags: [ Authors, Arts & performance, Texts & genres, Literary places, Rivers & marshes ]
-image: https://raw.githubusercontent.com/kent-map/images/main/banners/19c.jpg
+image: https://upload.wikimedia.org/wikipedia/commons/0/0a/The_School_for_Scandal_%28BM_1868%2C0808.5776_2%29.jpg
 permalink: /19c/19c-gertrude-warden-biography/
 published: true
 toc: false  
@@ -19,14 +19,10 @@ toc: false
 
 Gertrude Warden, actor and writer, was born in Brixton in 1859. The daughter of Charles and Alice Price, Gertrude enjoyed a life of privilege with her siblings Florence and Percy, until the failure of her father's business. Forced to leave her finishing school in Brighton, with her sister, Gertrude sought to make her way in the world working as a governess for two years before taking to the stage. She appeared as one of the schoolgirls in the Bancrofts’ revival of _The School for Scandal_ and later took roles in both London and provincial theatres, as well as touring America with Mrs Langtry. In her sister, [Florence Warden]({{ site.baseurl }}/19c/19c-florence-warden-biography)'s production, _The House on the Marsh_ (1885), she played the “disagreeable” Mrs Rayner.[^ref2] 
 
-{% include embed/image.html src="wc:The_School_for_Scandal_%28BM_1868%2C0808.5776_2%29.jpg" aspect="1.754" caption="The School for Scandal" %}
-
 {% include embed/image.html src="wc:Lillie_Langtry.jpg" aspect="0.764" caption="Lillie Langtry" %}
 
 In September 1887, Gertrude appeared in Henry Arthur Jones’s play 'Heart of Hearts' at the Vaudeville Theatre, and after this performance, she became typecast as the 'vindictive young lady of fashion'.[^ref3]    Eventually, she grew tired of the relentlessness: “I got sick of doing the hack work of touring, and took up my pen to write, and was successful from the start.”[^ref4]  Her first novel _As a Bird to the Snare_, described as a 'deeply interesting story' was published in 1888.[^ref5]  She would go on to write over 30 romance and mystery novels.
-
-{% include embed/image.html src="wc:Vaudeville_Theatre_London.jpg" aspect="0.667" caption="Vaudeville Theatre, London" %}
-
+<br><br>
 In 1889, Gertrude married John William (Wilton) Jones, playwright and journalist who was known for writing light-hearted comedies, melodramas and pantomimes.  As well as playwriting, he contributed poetry and was sub-editor for _Town and Country_ magazine and started a short-lived magazine called _The Vaudeville_. He was described by his friend Horace Lennard as 'a long awkward fellow, with a heart as big as a lion’s and an everlasting smile.'[^ref5]   The couple settled in Fulham and enjoyed a good working relationship, frequently co-writing and acting together, as shown in _Woman’s Proper Place_ (1896)  and _The Cruel City_ (1896).  In 'A chat with Mr and Mrs Wilton Jones' (The Sketch, 1895) the couple described how they discussed their plays together on their walks to Richmond Park often “wrangling” over the dialogue.[^ref6]
 
 {% include embed/image.html src="wc:G_Durand_Saturday_Night_at_the_Victoria_Theatre_BL.jpg" aspect="0.757" caption="Saturday Night at the Victoria Theatre, wood-engraving, published in The Graphic, 26 October 1872" %}
@@ -44,8 +40,6 @@ On arrival at the railway station in Cranling (a hybrid of Cranbrook and Sandlin
 {% include embed/image.html src="wc:St_Stephen%2C_Lympne%2C_Kent_-_geograph.org.uk_-_326052.jpg" aspect="1.19" caption="St Stephen, Lympne, Kent" %}
 
 {% include embed/image.html src="wc:Sandling_Junction_station_%28postcard%29.jpg" aspect="1.63" caption="Sandling Junction Station, 1910s" %}
-
-{% include embed/map.html center="Q7416406" zoom="15" markers="Q7416406" allmaps="08f8a4bca9b4dd3a~Kent Ordnance Survey 1860" %}
 
 According to the landlady at the Rose and Crown, where Hervey stays, 'Life at Lythinge was ‘so dull’ she complained, and her former existence in a tiny marsh hamlet was one of wild dissipation and delight by comparison, barring the ague.' [^ref13].  The hotel is not all it was cracked up to be and the landlady stood in dread of the “occasional soldiers who came over from Sandhythe” These would have been the soldiers at the School of Musketry in [Hythe](Q967166).
 
@@ -73,10 +67,6 @@ In the story, Hervey becomes enchanted by Lilith, a young girl of about 15 who '
 {% include embed/map.html center="Q2056118" zoom="15" markers="Q2056118" allmaps="08f8a4bca9b4dd3a~Kent Ordnance Survey 1860" %}
 
 It is unlikely that Gertrude’s stay in Kent was as long as her protagonist's, but her sorrow was probably as real. In 1899 she married Auguste Devot de Quillacq, a long-standing family friend, who was 18 years older than her and they moved to Monaco, where she enjoyed life on the Riviera and became acquainted with [Baroness Orczy]({{ site.baseurl }}/20c/20c-orczy-biography).[^ref19] She was a member of the Women's Writers' Suffrage League, along with [Sarah Grand]({{ site.baseurl }}/19c/19c-grand-biography).
-
-This article was published: 25 September 2021.
-
-{% include embed/image.html src="wc:Baroness_Emma_Orczy_%28Bassano%29.jpg" aspect="0.757" caption="Baroness Orczy" %}
 
 ### References
 
