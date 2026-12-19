@@ -1,7 +1,7 @@
 ---
 title: "The Ballad of Salt and Stone"
 description: A modern-day ballad for East Kent
-author: Carolyn Oulton
+author: Professor Carolyn Oulton
 date: 2026-10-01
 categories: [ 21c ]
 tags: [ Poetry ]
