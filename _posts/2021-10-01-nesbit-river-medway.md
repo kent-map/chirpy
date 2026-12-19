@@ -1,5 +1,5 @@
 ---
-title: "Edith Nesbit, River Medway"
+title: "Edith Nesbit and the River Medway"
 description: "Edith Nesbit’s writing turns the River Medway into a lived landscape of barges, towpaths, inns, and riverbank flora, linking everyday travel and leisure to vivid natural description. Passages from In Homespun, The Wouldbegoods, Salome and the Head, and The Incredible Honeymoon anchor her imagination in specific places such as Tonbridge and Yalding while also condemning utilitarian building that threatens the river’s character."
 author: Eleanor Fitzsimons
 date: 2021-10-01
