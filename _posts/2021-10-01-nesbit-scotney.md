@@ -1,5 +1,5 @@
 ---
-title: "Edith Nesbit, Scotney Castle"
+title: "Edith Nesbit and Scotney Castle"
 description: "Edith Nesbit’s visit to Scotney Castle and a suggestion from Oswald Barron link Kent place-names to the adult novel The Secret of Kyriels and to ideas behind The Railway Children. Scotney Castle, Brenchley, and the Cryals farmhouse anchor a layered history that runs from medieval Kyriell family power in Kent to later literary inspiration and travel connections."
 author: Eleanor Fitzsimons
 date: 2021-10-01
