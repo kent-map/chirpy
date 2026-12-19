@@ -30,9 +30,9 @@ Listen to the ballad here.
 
 {% include audio.html src="Ballad-of-Salt-and-Stone.m4a" %}
 
-### References
-
-You can read more about the project funded by The National Lottery Heritage Fund - Salt and Stone [here](https://www.digitaldrama.org/project/salt-and-stone/)
+Using money raised by National Lottery players, The National Lottery Heritage Fund supports projects that connect people and communities 
+with the UK’s heritage. [Name of project] is made possible with The National Lottery Heritage Fund. Thanks to National Lottery players, we have been 
+able to create a modern ballad for Kent and engage communities with their heritage. You can read more about the project funded by The National Lottery Heritage Fund - Salt and Stone [here](https://www.digitaldrama.org/project/salt-and-stone/)
 
 ![The National Lottery Heritage Fund logo](heritage-fund-logo.svg)
 
