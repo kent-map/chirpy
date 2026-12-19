@@ -36,4 +36,7 @@ able to create a modern ballad for Kent and engage communities with their herita
 
 ![The National Lottery Heritage Fund logo](heritage-fund-logo.svg)
 
+![](TNLHF_English_Acknowledgement_Stamp_Colour_PNG.png){: style="float:left;height:10em;width:10em;margin:0 1em 0 0;padding: 0.5em;"}
+
+
 Thanks to National Lottery players.
