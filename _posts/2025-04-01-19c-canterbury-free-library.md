@@ -3,10 +3,10 @@ title: "Canterbury Free Library"
 description: "The Free Library in Canterbury opened in 1858, making it the first in the country to be established under the 1850 Library Act. Early catalogues show the library building on the collections it had acquired from the Canterbury Philosophical and Literary Institution. The library’s readers, from lovers of Mary Braddon to WW1 soldiers, contributed to the changing culture of the city over these years."
 author: Professor Carolyn Oulton
 date: 2025-04-01
-categories: [ 19c ]
+categories: [ built ]
 tags: [ Culture & society, Towns & cities, Politics & reform, Texts & genres, Buildings & architecture ]
 image: https://upload.wikimedia.org/wikipedia/commons/e/ec/Windows_in_Canterbury_01.JPG
-permalink: /19c/19c-canterbury-free-library/
+permalink: /built/19c-canterbury-free-library/
 published: true
 toc: false  
 ---
