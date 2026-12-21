@@ -96,7 +96,7 @@ Sent to Carolyn and Michelle for choice on 2026-12-06 as a candidate sheet (maps
 They chose (reported by Ron, 2026-12-21) map C and images 1, 2, 3, 6, 11 and 12:
 
 - **Map:** option C, Greenwood's map of Kent (surveyed 1819–20), cropped to the north and east of the county under the map's large "Map of the County of Kent" title.
-  Source: David Rumsey Map Collection, record RUMSEY~8~1~319346~90088266, region 3741,818,6100,3431 of the full scan, stored as `assets/img/hero/greenwood-kent-1819-20-title.jpg`.
+  Source: David Rumsey Map Collection, record RUMSEY~8~1~319346~90088266, region 3741,818,5604,3152 of the full scan (trimmed on 2026-12-21 to drop the scale bar at the right edge), stored as `assets/img/hero/greenwood-kent-1819-20-north-east.jpg`.
   Licence: CC BY-NC-SA 3.0. Credit as the collection asks: "David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries".
   The crop is an adaptation, so the credit line also names the licence.
 - **Essay slides (6)**, in this order:
@@ -114,7 +114,7 @@ Changing the selection later means moving `hero: true` between essays and, for t
 - `_includes/hero-slideshow.html` builds the markup: the map from `page.hero_map`, then every published essay with `hero: true`, sorted by `hero_order`.
 - `index.html` replaces the single `.banner` div and its inline style with that include.
 - `assets/css/hero-slideshow.css` and `assets/js/hero-slideshow.js`: plain CSS and a small script, no carousel library.
-- The map image is stored in the repository at `assets/img/hero/greenwood-kent-1819-20-title.jpg` (1600 × 900).
+- The map image is stored in the repository at `assets/img/hero/greenwood-kent-1819-20-north-east.jpg` (1600 × 900).
 - Commons images are requested through `_includes/media-url.html` at its default 1280 px width, one of Wikimedia's standard thumbnail sizes, rather than the full originals the essays link to. Images hosted elsewhere pass through `media-url.html` unchanged.
 - Slides are `<img>` elements with alt text, not CSS backgrounds.
 - `assets/img/hero.jpg` is deleted; only `index.html` refers to it, and the social preview uses `/assets/img/kmo.png`.

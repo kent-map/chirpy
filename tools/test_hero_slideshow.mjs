@@ -30,7 +30,7 @@ test('slides are the map then the flagged essays in order', () => {
 test('only the first slide loads eagerly', () => {
   const eager = imgs.filter((t) => attr(t, 'src') !== undefined);
   assert.equal(eager.length, 1);
-  assert.ok(attr(imgs[0], 'src').endsWith('/assets/img/hero/greenwood-kent-1819-20-title.jpg'));
+  assert.ok(attr(imgs[0], 'src').endsWith('/assets/img/hero/greenwood-kent-1819-20-north-east.jpg'));
   assert.equal(attr(imgs[0], 'loading'), undefined, 'the theme must not lazy-load the map');
   assert.ok(!section.includes('preview-img'), 'the theme must not wrap slide images');
   assert.equal(imgs.slice(1).filter((t) => attr(t, 'data-src')).length, 6);
