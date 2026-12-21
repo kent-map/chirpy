@@ -1,5 +1,5 @@
 ---
-title: "Edith Nesbit, Lee"
+title: "Edith Nesbit and Lee"
 description: "Edith Nesbit’s home in Lee placed a prominent children’s writer inside a rapidly growing suburban district on Kent’s historic edge. Newspaper gossip about the Fabian household shows how socialist politics and aesthetic domestic life challenged bourgeois respectability in late Victorian Lee."
 author: Eleanor Fitzsimons
 date: 2021-10-01

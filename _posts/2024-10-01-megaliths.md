@@ -53,8 +53,6 @@ There are various reasons that people give for the name. An endearing story is t
 shepherd called Kit used the stones as a shelter in hard weather, another that the name is derived 
 from the Celtic ked coerd which translates as “Tomb in the Forest”.[^ref10]
 
-{% include embed/image.html src="wc:thumbnail.jpg" aspect="1.49" caption="The graphic and historical illustrator; an original miscellany of literary, antiquarian, and topographical information, embellished with one hundred and fifty woodcuts, 1834" %}
-
 Evans[^ref2] suggests that medieval people saw megaliths as the work of fairies, giants or other 
 supernatural powers. According to local legend, if someone places a personal object on the capstone 
 and walks around the stones three times, the object disappears. Unsurprisingly, people need to do 

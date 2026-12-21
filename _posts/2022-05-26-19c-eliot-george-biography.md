@@ -1,7 +1,7 @@
 ---
 title: "Mary Ann/ Marian Evans 
               [pseud. George Eliot] (1819 –1880)"
-description: "Michelle Crowther describes the 1850s Kent holidays of the author Mary Ann/Marian Evans 
+description: "Michelle Crowther describes the 1852 Kent holiday of the author Mary Ann/Marian Evans 
        better known by her pseudonym, George Eliot."
 author: Michelle Crowther
 date: 2022-05-26
@@ -16,14 +16,14 @@ toc: false
 “I warn you against [Ramsgate](Q736439) which is a strip of London come out for an airing. [Broadstairs](Q922739) is perfect, and I have the snuggest little lodgings conceivable with a motherly good woman and a nice little damsel of 14 to wait on me.”[^ref1]
 <br><br>
 Marian Evans, later known as the novelist, George Eliot, visited [Broadstairs]({{ site.baseurl }}/dickens/broadstairs-19th-century) in the summer of 1852. She had moved to London two years earlier, with the intention of becoming a writer and had gained work as assistant editor of the _Westminster Review_, but the work depressed her, and by July 1852 she was “sadly in want of the change.”[^ref2] She wrote to her friend Sara Hennell that she felt “bothered to death with article-reading and scrap work of all sorts: it is clear my poor head will never produce anything under these circumstances, but I am patient.”[^ref3] She was also suffering from unrequited love, having recently been spurned by philosopher and biologist Herbert Spencer whom she had met through her friend, the publisher John Chapman.
+<br><br>
+According to Hughes it was unusual for a single woman to holiday alone and so the Chapmans, with whom Evans lodged in London, escorted her to the coast, thus giving an air of respectability about her stay.[^ref4] She found lodgings at Chandos Cottage, near the seafront with <span data-mouseover-image-zoomto="327,743,1764,1293">Melinda Edger</span> (‘My nice, kind, blue-eyed landlady’) and her maid Eliza Bishop.[^ref5]
 
 {% include embed/image.html src="wc:George_Eliot_%281865%29_by_Frederick_William_Burton.jpg" aspect="0.738" caption="George Eliot, 1865" %}
 
 {% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/7cdfdb0a-69ae-4fd6-a2e4-1a9cd5dfe1d3.jpg" aspect="1.383" caption="Broadstairs" %}
 
 {% include embed/map.html center="Q26386990" zoom="12" markers="Q26386990" allmaps="bd3bb7d13a5d0a88~Moule Map of Kent, 1850" %}
-
-According to Hughes it was unusual for a single woman to holiday alone and so the Chapmans, with whom Evans lodged in London, escorted her to the coast, thus giving an air of respectability about her stay.[^ref4] She found lodgings at Chandos Cottage, near the seafront with <span data-mouseover-image-zoomto="327,743,1764,1293">Melinda Edger</span> (‘My nice, kind, blue-eyed landlady’) and her maid Eliza Bishop.[^ref5]
 
 There were two rooms in Chandos Cottage which Evans describes as “a sitting-room about eight feet by nine and a bedroom a little larger yet in that small space there is almost every comfort”.[^ref6] Evans wrote to her friend Cara Bray: “I pay a guinea a week for my rooms, so I shall not ruin myself by staying a month unless I commit excesses in coffee and sugar.”[^ref7] Coffee and sugar were not excessively expensive at this time, unlike tea which was three times the price of coffee, but reveal the additional charges that were imposed by landladies on seaside lodgings.[^ref8]   She also mentions eating mutton chops.[^ref9] Evans continues “I am thinking whether it would not be wise to retire from the world and live here for the rest of my days. With some fresh paper on the walls and an easy chair I think I could resign myself.”[^ref10] Clearly, Chandos Cottage was a little shabby.  
 

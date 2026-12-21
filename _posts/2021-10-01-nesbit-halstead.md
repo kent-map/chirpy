@@ -1,5 +1,5 @@
 ---
-title: "Edith Nesbit, Halstead"
+title: "Edith Nesbit and Halstead"
 description: "Edith Nesbit’s childhood in Halstead shaped the landscapes, houses, and everyday adventures that later reappear in her fiction. Orchards, pubs, a reputedly haunted Halstead Hall, and the nearby railway line become sources for scenes and moods in works such as The Wouldbegoods, The Phoenix and the Carpet, and The Railway Children. Local agricultural change and village life frame how memory, place, and storytelling intertwine in her writing."
 author: Eleanor Fitzsimons
 date: 2021-10-01

@@ -1,5 +1,5 @@
 ---
-title: "Edith Nesbit, Penshurst"
+title: "Edith Nesbit and Penshurst"
 description: "Edith Nesbit’s teenage stay in Penshurst links a vivid childhood memoir to the village’s churchyard, parkland, and spring landscape. Penshurst Place, the Sidney family estate, anchors the local history and shows how gardens, riverside walks, and cycle routes turn a remembered scene into a navigable literary landscape."
 author: Eleanor Fitzsimons
 date: 2021-10-01

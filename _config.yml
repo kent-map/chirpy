@@ -203,7 +203,13 @@ defaults:
       path: ""
       type: admin
     values:
-      layout: post 
+      layout: post
+  # The iframe viewers are noindex helper documents, not pages for search
+  # engines, so keep them out of sitemap.xml.
+  - scope:
+      path: "assets/components"
+    values:
+      sitemap: false 
       
 sass:
   style: compressed
