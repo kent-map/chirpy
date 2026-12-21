@@ -11,6 +11,8 @@
     hero_alt       alt text; default hero_caption, then the essay title
     hero_credit    source and licence
     hero_position  CSS object-position for the crop; default center
+    hero_zoom      enlarge the image around hero_position, e.g. 1.05, to trim
+                   scan borders or a printed caption; default none
     hero_order     position in the slideshow
 
   Only the first image loads with the page; assets/js/hero-slideshow.js loads
@@ -71,11 +73,16 @@
       {%- assign url = url | strip -%}
       {%- assign title = post.title | strip -%}
       {%- assign alt = post.hero_alt | default: post.hero_caption | default: title -%}
-      {%- assign n = forloop.index | plus: 1 %}
+      {%- assign n = forloop.index | plus: 1 -%}
+      {%- capture style -%}
+        {%- if post.hero_position %}object-position: {{ post.hero_position }};{% endif -%}
+        {%- if post.hero_zoom %} transform: scale({{ post.hero_zoom }}); transform-origin: {{ post.hero_position | default: 'center' }};{% endif -%}
+      {%- endcapture -%}
+      {%- assign style = style | strip %}
     <figure class="hero-slide" role="group" aria-roledescription="slide" aria-label="{{ n }} of {{ total }}">
       <img
            data-src="{{ url }}" alt="{{ alt | escape }}" width="1600" height="900" decoding="async"
-           {%- if post.hero_position %} style="object-position: {{ post.hero_position | escape }}"{% endif %}>
+           {%- if style != '' %} style="{{ style | escape }}"{% endif %}>
       <figcaption class="hero-caption">
         <a class="hero-caption-title" href="{{ post.url | relative_url }}">{{ title | escape }}</a>
         {%- if post.hero_caption or post.hero_credit %}

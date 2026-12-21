@@ -77,6 +77,7 @@ hero_caption: Hop-picking at Yalding, 1944   # what the image shows; second line
 hero_alt: Hop-pickers at work in a Kent hop garden   # default: hero_caption, then the essay title
 hero_credit: Ministry of Information · Public domain   # default: none shown
 hero_position: center 30%          # crop focus (CSS object-position); default: center
+hero_zoom: 1.05                    # enlarge around hero_position to trim scan borders; default: none (added 2026-12-21)
 hero_order: 2                      # lower comes first; essays without one follow, newest first
 ```
 

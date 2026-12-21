@@ -11,7 +11,8 @@ hero_order: 4
 hero_caption: "The Medway at Chatham, 1890s"
 hero_alt: "Sailing barges and rowing boats on the River Medway in front of the Chatham waterfront"
 hero_credit: "Photochrom print, Library of Congress · Public domain"
-hero_position: "center 60%"
+hero_position: "center 45%"
+hero_zoom: 1.06
 permalink: /19c/19c-chatham-dockyard/
 published: true
 toc: false  

@@ -12,6 +12,7 @@ hero_caption: "Coastal landscape near Dover, about 1810"
 hero_alt: "White chalk cliffs above a rough sea and a shingle beach"
 hero_credit: "Anonymous watercolour · Public domain"
 hero_position: "center 55%"
+hero_zoom: 1.04
 permalink: /landscape/kentish-chalk/
 published: true
 toc: false  
