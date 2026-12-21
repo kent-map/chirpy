@@ -31,7 +31,7 @@ Later, Queen Victoria wrote of her childhood: "I was brought up very simply — 
 
 {% include embed/image.html src="wc:Leopold_I%2C_King_of_the_Belgians_1818-50.jpg" aspect="0.608" caption="Leopold I" %}
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/2a68391b-9297-4e72-9a29-4c897cdda117.jpg" aspect="1.266" caption="The Pier at Broadstairs" attribution="Kent Maps Online" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/2a68391b-9297-4e72-9a29-4c897cdda117.jpg" aspect="1.266" caption="The Pier at Broadstairs" attribution="Stories of Kent" %}
 
 On the 3 November 1829, Victoria and her mother left [Broadstairs]({{ site.baseurl }}/dickens/broadstairs-19th-century), after a three month stay, attended by Lady Catherine Jenkinson, Baroness Lehzen and Sir John Conroy. They travelled to [Eastwell Park](Q2540442), near Ashford, the home of the Earl of Winchelsea.[^ref12]
 <br><br>

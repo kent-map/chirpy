@@ -32,7 +32,7 @@ Austin and his wife had lived here since their marriage in 1867, entertaining gu
 
 {% include embed/image.html src="wc:Mrs._Alfred_Austin.jpg" aspect="0.742" caption="Mrs Alfred Austin" %}
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/92a76fb8-2dd9-4c8f-9ab4-875516a84afc.jpg" aspect="1.56" caption="Swinford Manor" attribution="Kent Maps Online" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/92a76fb8-2dd9-4c8f-9ab4-875516a84afc.jpg" aspect="1.56" caption="Swinford Manor" attribution="Stories of Kent" %}
 
 In February 1896 the paper offered a prize ‘to the reader who will send the best reason for appointing Mr Alfred Austin to the office of Poet Laureate’, a feat it considered the more difficult because ‘A poet ought to be able to write poetry, and poetry is not necessarily all drivel.’[^ref8]
 <br><br>

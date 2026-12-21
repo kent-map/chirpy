@@ -57,7 +57,7 @@ It soon became too difficult to look after Isabella at home, although initially 
 
 Thackeray satirises 18th century [Tunbridge Wells]({{ site.baseurl }}/18c/18c-beau-nash-biography/) in _The Virginians_, set around 30 years before [Jane Austen]({{ site.baseurl }}/austen/austen-tunbridge-wells) described its ‘long ascent, half rock, half sand’;[^ref9]  as a first response to the news of a family mésalliance, one character ‘had fits and ran off to the solitude of her dear rocks at [Tunbridge Wells](Q665489), where she did not see above forty people of a night at cards.’[^ref10]  But his regret is palpable in ‘Tunbridge Toys’, an article written towards the end of his life. ‘As I look up from my desk, I see Tunbridge Wells Common and the rocks, the strange familiar place which I remember forty years ago.’[^ref11] Readers surely empathise with  the middle-aged author when, like [Dickens]({{ site.baseurl }}/dickens/dickens-biography/) revisiting the [Rochester]({{ site.baseurl }}/dickens/dickens-medway) of his own childhood, he finds that everything has changed and the place no longer knows him.
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/1b674697-28d5-4f4c-b603-89bfd74b0245.jpg" aspect="1.555" caption="Tunbridge Wells Common" attribution="Kent Maps Online" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/1b674697-28d5-4f4c-b603-89bfd74b0245.jpg" aspect="1.555" caption="Tunbridge Wells Common" attribution="Stories of Kent" %}
 
 {% include embed/map.html center="Q2001391" zoom="10" markers="Q2001391" allmaps="4478e36824ad9d1a~Greenwood 1829" %}
 

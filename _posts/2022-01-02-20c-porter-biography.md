@@ -45,7 +45,7 @@ With the death of her mother in 1912, Bertha’s connections with Hythe ended. I
 
 This article was published: 2 January 2022.
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/44468ea4-cc7a-44c7-8390-ebf9f8ec8db8.jpg" aspect="1.553" caption="Marine Parade, Hythe with Moyle Tower c.1914" attribution="Kent Maps Online Postcard Collection" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/44468ea4-cc7a-44c7-8390-ebf9f8ec8db8.jpg" aspect="1.553" caption="Marine Parade, Hythe with Moyle Tower c.1914" attribution="Stories of Kent Postcard Collection" %}
 
 ### References
 

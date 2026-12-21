@@ -54,7 +54,7 @@ The antiquarian and writer, Wilfred Cripps (1841-1903), regularly visited Farlei
 
 [Florence Warden]( /19c/19c-florence-warden-biography/) former actress turned writer spent some time here at the same period.  
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/071a49ae-7ac8-4b59-94ba-d7fdce39f57c.jpg" aspect="1.604" caption="1st Royal Scots Regt. at the Shorncliffe Barracks" attribution="Kent Maps Online Postcard Collection" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/071a49ae-7ac8-4b59-94ba-d7fdce39f57c.jpg" aspect="1.604" caption="1st Royal Scots Regt. at the Shorncliffe Barracks" attribution="Stories of Kent Postcard Collection" %}
 
 Not long after this, [H.G. Wells](/20c/20c-wellshg-biography/ ) moved to Beach Cottage  on the advice of his doctors, then later Arnold House, before commissioning his own house near the Riviera. He entertained many of the leading writers of the day here, including George Bernard Shaw, Henry James, Arnold Bennett, and [Joseph Conrad]( /19c/19c-conrad-biography/).[^ref10]  His novel _The Sea Lady_ is set in Sandgate.
 

@@ -46,7 +46,7 @@ On her return to Margate a year later, Dora continued to attract the crowds over
 
 In September 1804, Dora was back performing in Margate. The town had been quiet over the summer due to fears of invasion, but as the threat had subsided 'bathing rooms, promenades and masquerades are as well attended, as if neither Bonaparte nor his flotilla were in existence'.[^ref15] The theatre seats were full and the audience rapturously applauded as she performed the Widow Belmour in _The Way to Keep Him_ an 'elegant and pleasant work of the venerable dramatist, Arthur Murphy'.[^ref16] Mrs Jordan was a crowd-pleaser and the theatre managers had been astute in inviting her back after the quiet summer. Dora’s fans hung around her lodgings waiting for a glimpse of the famous actress and she was often forced to slip around the back to avoid them.[^ref17] The theatre prints trade must have been doing a roaring business. 
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/ebe26fbc-fe4d-43f4-90d3-fea24a3e68fa.jpg" aspect="1.519" caption="Bettison's Library, Hawley Square, Margate, 1820" attribution="Kent Maps Online" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/ebe26fbc-fe4d-43f4-90d3-fea24a3e68fa.jpg" aspect="1.519" caption="Bettison's Library, Hawley Square, Margate, 1820" attribution="Stories of Kent" %}
 
 {% include embed/map.html center="Q618045" zoom="14" markers="Q618045" allmaps="3cec6f180298eeb9~Mudge 1801" %}
 

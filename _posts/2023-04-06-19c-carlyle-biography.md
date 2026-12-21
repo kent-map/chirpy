@@ -34,7 +34,7 @@ Commenting on her hosts, who were 'civil and honest-looking and slow',[^ref4] Ja
 
 However, in a letter, written two days later, her disenchantment with Ramsgate becomes apparent. Although she admired the East Cliff which was 'clean and genteel and airy',[^ref5] she was less impressed with the rest of the town with its 'narrow, steep, confused streets like the worst parts of Brighton. The shops look nasty, the people nasty, the smells are nasty! (spoiled shrimps complicated with cesspool!)'[^ref6]
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/47ed345c-3d26-4e7f-a46e-3bdc267e68f4.jpg" aspect="1.539" caption="East Cliff Promenade" attribution="Kent Maps Online Collection" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/47ed345c-3d26-4e7f-a46e-3bdc267e68f4.jpg" aspect="1.539" caption="East Cliff Promenade" attribution="Stories of Kent Collection" %}
 
 In addition to the odours, the cacophony of street sounds, drove Jane to distraction: 
 
@@ -54,7 +54,7 @@ Jane died in 1966. After her death, Geraldine moved from London to [Sevenoaks](Q
 
 This article was published: 6 April 2023.
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/b0104c29-f227-4e1e-b231-3eba2e3ea4dd.jpg" aspect="1.224" caption="Sevenoaks High Street" attribution="Kent Maps Collection" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/b0104c29-f227-4e1e-b231-3eba2e3ea4dd.jpg" aspect="1.224" caption="Sevenoaks High Street" attribution="Stories of Kent Collection" %}
 
 ### References
 

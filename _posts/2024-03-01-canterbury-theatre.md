@@ -62,7 +62,7 @@ Canterbury was the setting for Edward Ravenscroft's 1694 comedy _The Canterbury 
 <br><br>
 The _Canterbury Guests_ which included incidental [music](https://youtu.be/S6-xhtK7rc8) composed by Henry Purcell does not appear to have been performed in Canterbury and the promised entertainment was only of the gastronomical variety. The Star Inn near St George's Gate dates from 1689 and The Rose from 1692 so it would appear Ravenscroft had local knowledge.
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/c8270a90-11bb-4a80-aa86-c01accee9063.jpg" aspect="1.296" caption="St George's Gate" attribution="Kent Maps Online Collection" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/c8270a90-11bb-4a80-aa86-c01accee9063.jpg" aspect="1.296" caption="St George's Gate" attribution="Stories of Kent Collection" %}
 
 Theatrical performances continued to delight Canterbury audiences throughout the eighteenth century. In 1729, Pinchbeck's Grand Theatre of the Muses, a machine with scenes and music, plied the streets of Dover, Sandwich and Canterbury offering a different kind of street entertainment.[^ref16] 
 <br><br>

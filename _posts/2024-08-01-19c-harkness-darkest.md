@@ -19,7 +19,7 @@ For the thousands of hop-pickers from London, the seasonal work in Kent offers a
 
 “[T]heir faces looked to him more degraded than they did in the Whitechapel streets. Effects are produced by contrast. In the East End, where everything is hideous, these men and women seemed to fit in with their surroundings; but here, with nature, they appeared to him out of place, as if the devil had spat forth human beings to mar the beauty of nature, because he and his demoniacal crew could not bear to see this earth clothed with so much beauty” (161). 
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/948d6553-5734-4adc-a5f6-d1fc256ad36d.jpg" aspect="1.33" caption="Incidents of Hop Picking: Dinner Time" attribution="Kent Maps Online Collection" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/948d6553-5734-4adc-a5f6-d1fc256ad36d.jpg" aspect="1.33" caption="Incidents of Hop Picking: Dinner Time" attribution="Stories of Kent Collection" %}
 
 The sense that the seasonal workers do not belong there is reinforced by the behaviour of the local villagers, who took precautions prior to the nightly arrival of the hop-pickers in fear of theft and who set up their bins at a respectful distance, looking “askance at the scum of London” (160). Only the children briefly break the division between villagers and Londoners when some curious country children come to look at the Cockney infants lying between the rows of hops, only to find out that they look exactly like the country infants. 
 

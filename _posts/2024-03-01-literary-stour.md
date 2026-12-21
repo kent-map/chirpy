@@ -124,7 +124,7 @@ In the late nineteenth century the novelists [Somerset Maugham]({{ site.baseurl 
 <br><br>
 That is the section the optometrist knows off by heart: it is as far as most people get.
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/eff29696-dbaa-473f-b1c7-2287a6add0e7.jpg" aspect="1.61" caption="Canterbury Cathedral" attribution="Kent Maps Online" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/eff29696-dbaa-473f-b1c7-2287a6add0e7.jpg" aspect="1.61" caption="Canterbury Cathedral" attribution="Stories of Kent" %}
 
 The travel writer Patrick Leigh Fermor was expelled from King’s for holding hands with a greengrocer’s daughter, after which, in December 1933, he set out on his long journey across Europe to Constantinople. He later recollected his time at the school: 
 

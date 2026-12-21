@@ -47,7 +47,7 @@ In 1875, Hemery joined the Canterbury-based Persistent Scribblers Society and co
 
 In the following year, Hemery published his poem 'The Snow Angels' in the [_Kentish Gazette_]({{ site.baseurl }}/18c/18c-kentish-gazette).  From 1877-9, he achieved some success in the popular periodicals: _The New Monthly Magazine_, _Chamber’s Edinburgh Journal_, _St James’ Magazine_, _Tinsley’s Magazine_, _Mirth_ and _Bow Bells_ publishing at least 25 poems. 
 
-{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/3cb447d3-c9cf-47a9-aac5-f019f2f745aa.jpg" aspect="1.585" caption="Dane John Gardens, Canterbury" attribution="Kent Maps Online" %}
+{% include embed/image.html src="https://raw.githubusercontent.com/kent-map/kmo-forum-images/main/3cb447d3-c9cf-47a9-aac5-f019f2f745aa.jpg" aspect="1.585" caption="Dane John Gardens, Canterbury" attribution="Stories of Kent" %}
 
 Hemery's poetry was fairly standard sentimental fare and it is possible his desire to be a poet created tensions at home. His father John, who was a bank manager wrote to the navy in 1875, 1876 and 1878 requesting that Francis not be allowed to commute his pension. Whether this was because he desired his son to become a successful man of business, or whether he recognised that he could not be trusted with money is uncertain.
 
