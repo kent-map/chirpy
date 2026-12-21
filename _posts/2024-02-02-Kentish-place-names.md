@@ -71,4 +71,4 @@ Mills. A. D. (1998) _The Oxford Dictionary of English Place-Names_ OUP: Oxford.
 ### References
 
 [^ref1]: Walker Reed, Allen (1979) "The Evocative Power of Place Names in the Poetry of Carl Sandburg," _Literary Onomastics Studies_: Vol. 6, Article 3. Available at: http://digitalcommons.brockport.edu/los/vol6/iss1/3   
-[^ref2]: https://www.kent-maps.online/landscape/kentish-landscapes/
+[^ref2]: https://storiesofkent.org.uk/landscape/kentish-landscapes/

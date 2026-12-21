@@ -14,17 +14,18 @@ timezone: Europe/London
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Kent Maps Online # the main title
+title: Stories of Kent # the main title
 
 tagline: Exploring Kent's History, Landscapes, and Literature. # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  Kent Maps Online publishes illustrated, map-based essays on the history,
-  landscapes and literature of Kent, England, from Canterbury Christ Church University.
+  Stories of Kent publishes illustrated essays, with historic maps and images,
+  on the history, landscapes and literature of Kent, England, from Canterbury
+  Christ Church University.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: https://www.kent-maps.online # the base hostname & protocol for your site
+url: https://storiesofkent.org.uk # the base hostname & protocol for your site
 
 github:
   username: kent-map # change to your GitHub username
@@ -36,7 +37,7 @@ twitter:
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: Kent Maps Online
+  name: Stories of Kent
   email: carolyn.oulton@canterbury.ac.uk # change to your email address
   links:
     # The first element serves as the copyright owner's link
