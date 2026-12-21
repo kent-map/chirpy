@@ -20,23 +20,24 @@ const MAP_CREDIT =
   'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries · CC BY-NC-SA 3.0';
 
 test('slides are the map then the flagged essays in order', () => {
-  assert.equal(slides.length, 8);
+  assert.equal(slides.length, 7);
   assert.match(slides[0], /Greenwood/);
   assert.match(slides[1], /href="[^"]*\/16c\/16c-spanish-armada\/"/);
-  assert.match(slides[7], /href="[^"]*\/landscape\/cathedral-landscape\/"/);
+  assert.match(slides[5], /href="[^"]*\/20c\/20c-jarman-biography\/"/);
+  assert.match(slides[6], /href="[^"]*\/landscape\/cathedral-landscape\/"/);
 });
 
 test('only the first slide loads eagerly', () => {
   const eager = imgs.filter((t) => attr(t, 'src') !== undefined);
   assert.equal(eager.length, 1);
-  assert.ok(attr(imgs[0], 'src').endsWith('/assets/img/hero/greenwood-kent-1819-20.jpg'));
+  assert.ok(attr(imgs[0], 'src').endsWith('/assets/img/hero/greenwood-kent-1819-20-title.jpg'));
   assert.equal(attr(imgs[0], 'loading'), undefined, 'the theme must not lazy-load the map');
   assert.ok(!section.includes('preview-img'), 'the theme must not wrap slide images');
-  assert.equal(imgs.slice(1).filter((t) => attr(t, 'data-src')).length, 7);
+  assert.equal(imgs.slice(1).filter((t) => attr(t, 'data-src')).length, 6);
 });
 
 test('Commons images use 1280px thumbnails', () => {
-  assert.equal(imgs.length, 8);
+  assert.equal(imgs.length, 7);
   for (const t of imgs.slice(1)) {
     const src = attr(t, 'data-src');
     assert.ok(src.startsWith('https://upload.wikimedia.org/wikipedia/commons/thumb/'), src);

@@ -9,6 +9,12 @@ image: https://upload.wikimedia.org/wikipedia/commons/3/36/Derek_Jarman%27s_gard
 permalink: /20c/20c-jarman-biography/
 published: true
 toc: false  
+hero: true
+hero_order: 5
+hero_caption: "Prospect Cottage, Dungeness, 2007"
+hero_alt: "Derek Jarman's black-tarred cottage with yellow window frames, behind a shingle garden of grey-green shrubs and white flowers"
+hero_credit: "Jasper33, Wikimedia Commons · Public domain"
+hero_position: "center 15%"
 ---
 
 Derek Jarman, painter, poet, film-maker, was born in 1942 in Northwood, [Thanet](Q590422) (not quite ‘behind the great white cliffs of Dover’ as stated by Jarman in Chroma), and died at St Bartholomew’s Hospital, Smithfield in the City of London in 1994. In the last volume of his diaries _Smiling in Slow Motion_, Jarman poignantly records a fall of snow at Dungeness on 20 December 1993 and his relief at the receipt of a letter from the Reverend Ford confirming he can be buried at St Clement’s Churchyard, [Old Romney](Q2602144).

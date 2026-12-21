@@ -6,12 +6,6 @@ date: 2021-03-01
 categories: [ 19c ]
 tags: [ Towns & cities, Culture & society, Conflict & war, Travel & transport ]
 image: https://upload.wikimedia.org/wikipedia/commons/6/62/West_Gate_Canterbury_postcard.jpg
-hero: true
-hero_order: 6
-hero_caption: "West Gate, Canterbury, postcard before 1914"
-hero_alt: "The twin round towers of Canterbury's West Gate at the end of a street of old houses"
-hero_credit: "Postcard · Public domain"
-hero_position: "center 45%"
 permalink: /19c/19c-canterbury/
 published: true
 toc: false  

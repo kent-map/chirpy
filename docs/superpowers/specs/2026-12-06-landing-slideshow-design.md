@@ -2,7 +2,7 @@
 
 Date: 2026-12-06.
 Status: approved by Ron, 2026-12-06, on the assumption that Carolyn and Michelle approve the concept.
-The map and essay images below are provisional until they choose from the candidate sheet.
+Carolyn and Michelle chose the images on the candidate sheet (see Selection).
 
 ## Intent
 
@@ -89,25 +89,23 @@ The map slide is not an essay, so it is defined once in the front matter of `ind
 The current image has the site name and tagline painted in.
 The sidebar already shows both, and "Welcome to Kent Maps Online!" sits directly under the banner, so the new banner carries only the caption and credit.
 
-### Provisional selection
+### Selection
 
 Sent to Carolyn and Michelle for choice on 2026-12-06 as a candidate sheet (maps A–D, essay images 1–12).
-Until they choose, v1 uses:
+They chose (reported by Ron, 2026-12-21) map C and images 1, 2, 3, 6, 11 and 12:
 
-- **Map:** option D, Greenwood's map of Kent (surveyed 1819–20), cropped to keep the "Map of the County of Kent" title with most of the county.
-  Source: David Rumsey Map Collection, record RUMSEY~8~1~319346~90088266, region 1169,818,8600,4838 of the full scan.
+- **Map:** option C, Greenwood's map of Kent (surveyed 1819–20), cropped to the north and east of the county under the map's large "Map of the County of Kent" title.
+  Source: David Rumsey Map Collection, record RUMSEY~8~1~319346~90088266, region 3741,818,6100,3431 of the full scan, stored as `assets/img/hero/greenwood-kent-1819-20-title.jpg`.
   Licence: CC BY-NC-SA 3.0. Credit as the collection asks: "David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries".
   The crop is an adaptation, so the credit line also names the licence.
-- **Essay slides (7)**, in this order:
+- **Essay slides (6)**, in this order:
   1. The Spanish Armada (painting) – *The Spanish Armada and Kent*
   2. Rochester, Edward Dayes, 1799 – *Edwin Drood: a Curated Walk*
   3. Coastal landscape near Dover, about 1810 – *The Kentish Chalk*
   4. The Medway at Chatham, 1890s – *Chatham Dockyard*
-  5. The Leas, Folkestone, 1890s – *Dickens and Folkestone*
-  6. West Gate, Canterbury, postcard – *Canterbury in the 19th Century*
-  7. Canterbury Cathedral from Wincheap, 2026 – *Canterbury Cathedral in its Landscape Setting*
+  5. Prospect Cottage, Dungeness, 2007 – *Derek Jarman*
+  6. Canterbury Cathedral from Wincheap at harvest, 2026 – *Canterbury Cathedral in its Landscape Setting*
 
-Left out of v1 from the sheet: the Staplehurst crash (grim as a welcome), Broadstairs Jetty, the cattle market, Prospect Cottage, and the Spitfires (photographed outside Kent).
 Changing the selection later means moving `hero: true` between essays and, for the map, replacing one image file and the `hero_map` entry.
 
 ### Build
@@ -115,7 +113,7 @@ Changing the selection later means moving `hero: true` between essays and, for t
 - `_includes/hero-slideshow.html` builds the markup: the map from `page.hero_map`, then every published essay with `hero: true`, sorted by `hero_order`.
 - `index.html` replaces the single `.banner` div and its inline style with that include.
 - `assets/css/hero-slideshow.css` and `assets/js/hero-slideshow.js`: plain CSS and a small script, no carousel library.
-- The map image is stored in the repository at `assets/img/hero/greenwood-kent-1819-20.jpg` (about 1600 px wide).
+- The map image is stored in the repository at `assets/img/hero/greenwood-kent-1819-20-title.jpg` (1600 × 900).
 - Commons images are requested through `_includes/media-url.html` at its default 1280 px width, one of Wikimedia's standard thumbnail sizes, rather than the full originals the essays link to. Images hosted elsewhere pass through `media-url.html` unchanged.
 - Slides are `<img>` elements with alt text, not CSS backgrounds.
 - `assets/img/hero.jpg` is deleted; only `index.html` refers to it, and the social preview uses `/assets/img/kmo.png`.
@@ -137,4 +135,4 @@ This is accepted; the date logic is not changed.
 - Reduced-motion and no-script behaviour.
 - Keyboard: every control reachable and labelled; pause stops rotation.
 - No layout shift when slides load.
-- The built page lists eight slides in the expected order, each image URL resolves, and no request goes to the old `hero.jpg`.
+- The built page lists seven slides in the expected order, each image URL resolves, and no request goes to the old `hero.jpg`.

@@ -6,12 +6,6 @@ date: 2020-06-01
 categories: [ dickens ]
 tags: [ Authors, Literary places, Coast & sea, Texts & genres, Travel & transport ]
 image: https://upload.wikimedia.org/wikipedia/commons/f/f3/The_Lees_-i.e.%2C_Leas-%2C_Folkestone%2C_England-LCCN2002696746.jpg
-hero: true
-hero_order: 5
-hero_caption: "The Leas, Folkestone, 1890s"
-hero_alt: "Paths winding down the green cliffside below grand hotels, with the pier and sea beyond"
-hero_credit: "Photochrom print, Library of Congress · Public domain"
-hero_position: "center 45%"
 permalink: /dickens/dickens-folkestone/
 published: true
 toc: false  

@@ -7,7 +7,7 @@ categories: [ landscape ]
 tags: [ Buildings & architecture, Towns & cities, Maps & place-making, Countryside & farming ]
 image: https://upload.wikimedia.org/wikipedia/commons/3/3f/Harvest_Time_at_Wincheap_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
 hero: true
-hero_order: 7
+hero_order: 6
 hero_caption: "Canterbury Cathedral from Wincheap at harvest, 2026"
 hero_alt: "Canterbury Cathedral's towers above trees, beyond a harvested field with hay bales"
 hero_credit: "Digihum, Wikimedia Commons · CC BY 4.0"
