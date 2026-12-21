@@ -1,6 +1,6 @@
 ---
 # the default layout is 'page'
-title: About the Site
+title: About Stories of Kent
 icon: fas fa-info-circle
 order: 2
 ---
