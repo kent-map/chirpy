@@ -1,5 +1,9 @@
 <head>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  {%- if site.noindex %}
+  <!-- Dev site: keep it out of search results (set by the dev deploy workflow). -->
+  <meta name="robots" content="noindex, nofollow">
+  {%- endif %}
   {%- if page.url == '/404.html' %}
   {% include redirect-404.html %}
   {%- endif %}

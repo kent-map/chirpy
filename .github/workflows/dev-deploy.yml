@@ -1,0 +1,101 @@
+name: "Build and Deploy Stories of Kent dev site"
+
+# Builds the stories-of-kent branch and publishes it to the gh-pages branch of
+# kent-map/stories-of-kent, which GitHub Pages serves at storiesofkent.org.uk.
+# The live site (kent-maps.online) is built from main by pages-deploy.yml.
+#
+# Needs the repository secret STORIES_OF_KENT_DEPLOY_KEY: the private half of
+# a deploy key with write access on kent-map/stories-of-kent.
+
+on:
+  push:
+    branches:
+      - stories-of-kent
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: "dev-site"
+  cancel-in-progress: true
+
+env:
+  DEV_ORIGIN: https://storiesofkent.org.uk
+  DEV_DOMAIN: storiesofkent.org.uk
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          ref: stories-of-kent
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install Node build tools
+        run: npm ci
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
+
+      - name: Generate dev site configuration
+        # Dev only: the new address, no analytics, and a noindex tag on every page.
+        run: |
+          ruby <<'RUBY'
+          require 'yaml'
+          config = {
+            'url' => ENV.fetch('DEV_ORIGIN'),
+            'baseurl' => '',
+            'noindex' => true,
+            'analytics' => { 'google' => { 'id' => '' } }
+          }
+          File.write(File.join(ENV.fetch('RUNNER_TEMP'), 'dev-site.yml'), YAML.dump(config))
+          RUBY
+
+      - name: Build site
+        run: bundle exec jekyll b --config "_config.yml,$RUNNER_TEMP/dev-site.yml" -d _site
+        env:
+          JEKYLL_ENV: "production"
+
+      - name: Optimize deployment images
+        run: node tools/optimize_deployment_images.mjs _site/assets/posts
+
+      - name: Build Pagefind search index
+        run: npx --no-install pagefind --site _site
+
+      - name: Check built HTML
+        run: bundle exec ruby tools/check_built_html.rb _site
+
+      - name: Unit tests
+        run: |
+          SITE_DIR=_site node --test tools/test_redirect_404.mjs
+          SITE_DIR=_site node --test tools/test_hero_slideshow.mjs
+
+      - name: Check the dev site is hidden from search and analytics
+        run: |
+          grep -q '<meta name="robots" content="noindex, nofollow">' _site/index.html
+          ! grep -rq 'G-V9JN3SXE9Z' _site --include='*.html'
+
+      - name: Publish to kent-map/stories-of-kent
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          deploy_key: ${{ secrets.STORIES_OF_KENT_DEPLOY_KEY }}
+          external_repository: kent-map/stories-of-kent
+          publish_branch: gh-pages
+          publish_dir: ./_site
+          cname: ${{ env.DEV_DOMAIN }}
+          force_orphan: true
+          enable_jekyll: false
+          user_name: "github-actions[bot]"
+          user_email: "41898299+github-actions[bot]@users.noreply.github.com"
+          full_commit_message: "Deploy ${{ github.sha }} from kent-map/chirpy@stories-of-kent"
