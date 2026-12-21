@@ -31,9 +31,15 @@ test('only the first slide loads eagerly', () => {
   const eager = imgs.filter((t) => attr(t, 'src') !== undefined);
   assert.equal(eager.length, 1);
   assert.ok(attr(imgs[0], 'src').endsWith('/assets/img/hero/greenwood-kent-1819-20-north-east.jpg'));
-  assert.equal(attr(imgs[0], 'loading'), undefined, 'the theme must not lazy-load the map');
+  assert.equal(attr(imgs[0], 'loading'), undefined, 'the theme must not lazy-load the first image');
   assert.ok(!section.includes('preview-img'), 'the theme must not wrap slide images');
   assert.equal(imgs.slice(1).filter((t) => attr(t, 'data-src')).length, 6);
+});
+
+test('a preconnect hint appears only when the first image is remote', () => {
+  const first = attr(imgs[0], 'src');
+  const hinted = /<link rel="preconnect" href="https:\/\/upload\.wikimedia\.org">/.test(html);
+  assert.equal(hinted, first.startsWith('https://upload.wikimedia.org/'));
 });
 
 test('Commons images use 1280px thumbnails', () => {

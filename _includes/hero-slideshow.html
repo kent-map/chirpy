@@ -1,9 +1,12 @@
 {%- comment -%}
   Landing page slideshow.
 
-  Slide 1 is the map described by page.hero_map (image, caption, alt, credit,
-  credit_link). The rest are published essays with `hero: true`: those with a
-  hero_order first, lowest first, then the others newest first.
+  Slides are published essays with `hero: true` (those with a hero_order
+  first, lowest first, then the others newest first), plus an optional
+  non-essay slide described by page.hero_map in index.html:
+    image, caption, alt, credit, credit_link, position, zoom
+    order          its position among the slides; default 1 (first)
+  Leave hero_map out and the slideshow is essays only.
 
   Per-essay front matter (all optional except hero):
     hero_image     image to use; default the essay's `image`
@@ -15,13 +18,14 @@
                    scan borders or a printed caption; default none
     hero_order     position in the slideshow
 
-  Only the first image loads with the page; assets/js/hero-slideshow.js loads
-  the rest and adds rotation and controls. Without the script, the map shows
-  as a still. See docs/superpowers/specs/2026-12-06-landing-slideshow-design.md.
+  Only the first slide's image loads with the page; assets/js/hero-slideshow.js
+  loads the rest and adds rotation and controls. Without the script, the first
+  slide shows as a still. If the first image is remote, a preconnect hint
+  lets the browser start connecting to its host early. See docs/superpowers/specs/2026-12-06-landing-slideshow-design.md.
 
   The <img tags below start with a line break, not a space, on purpose:
   refactor-content.html rewrites every "<img " on the home page (wrapper div,
-  loading="lazy"), which would delay the map and fight the script.
+  loading="lazy"), which would delay the first image and fight the script.
 {%- endcomment -%}
 
 {%- assign map = page.hero_map -%}
@@ -29,18 +33,49 @@
 {%- assign ordered = flagged | where_exp: 'p', 'p.hero_order' | sort: 'hero_order' -%}
 {%- assign unordered = flagged | where_exp: 'p', 'p.hero_order == nil' -%}
 {%- assign essays = ordered | concat: unordered -%}
-{%- assign total = essays.size | plus: 1 -%}
+
+{%- assign has_map = false -%}
+{%- if map and map.image -%}{%- assign has_map = true -%}{%- endif -%}
+{%- assign total = essays.size -%}
+{%- assign map_pos = 0 -%}
+{%- if has_map -%}
+  {%- assign total = total | plus: 1 -%}
+  {%- assign map_pos = map.order | default: 1 | plus: 0 -%}
+  {%- if map_pos < 1 -%}{%- assign map_pos = 1 -%}{%- endif -%}
+  {%- if map_pos > total -%}{%- assign map_pos = total -%}{%- endif -%}
+{%- endif -%}
+
+{%- if total > 0 -%}
+
+{%- comment -%} URL of the first slide, for a preconnect hint when it is remote. {%- endcomment -%}
+{%- if map_pos == 1 -%}
+  {%- assign first_url = map.image -%}
+{%- else -%}
+  {%- assign first_essay = essays.first -%}
+  {%- capture first_url -%}{% include hero-essay-url.html post=first_essay %}{%- endcapture -%}
+{%- endif -%}
+{%- assign first_url = first_url | strip -%}
 
 <link rel="stylesheet" href="{{ '/assets/css/hero-slideshow.css' | relative_url }}">
+{%- if first_url contains '://' -%}
+  {%- assign origin_parts = first_url | split: '/' %}
+<link rel="preconnect" href="{{ origin_parts[0] }}//{{ origin_parts[2] }}">
+{%- endif %}
 
-<section class="hero-slideshow" aria-roledescription="carousel" aria-label="Images from Kent Maps Online">
+<section class="hero-slideshow" aria-roledescription="carousel" aria-label="Images from {{ site.title | escape }}">
   <div class="hero-slides">
-    <figure class="hero-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of {{ total }}">
-      <img
-           src="{{ map.image | relative_url }}" alt="{{ map.alt | default: map.caption | escape }}"
-           width="1600" height="900" fetchpriority="high" decoding="async"
-           {%- if map.position %} style="object-position: {{ map.position | escape }}"{% endif %}>
-      <figcaption class="hero-caption">
+    {%- assign essay_i = 0 -%}
+    {%- for n in (1..total) -%}
+      {%- if n == map_pos -%}
+        {%- if map.image contains '://' -%}
+          {%- assign url = map.image -%}
+        {%- else -%}
+          {%- assign url = map.image | relative_url -%}
+        {%- endif -%}
+        {%- assign alt = map.alt | default: map.caption -%}
+        {%- assign position = map.position -%}
+        {%- assign zoom = map.zoom -%}
+        {%- capture caption -%}
         <span class="hero-caption-title">{{ map.caption | escape }}</span>
         <span class="hero-caption-detail">
           {%- if map.credit_link -%}
@@ -49,41 +84,17 @@
             {{ map.credit | escape }}
           {%- endif -%}
         </span>
-      </figcaption>
-    </figure>
-
-    {%- for post in essays -%}
-      {%- assign src = post.hero_image | default: post.image.path | default: post.image | strip -%}
-
-      {%- comment -%}
-        Essays often link the full-size original on upload.wikimedia.org.
-        Hand media-url.html the file name instead, so it asks for a thumbnail.
-      {%- endcomment -%}
-      {%- if src contains 'upload.wikimedia.org' -%}
-        {%- assign parts = src | split: '?' | first | split: '/' -%}
-        {%- if src contains '/thumb/' -%}
-          {%- assign idx = parts.size | minus: 2 -%}
-        {%- else -%}
-          {%- assign idx = parts.size | minus: 1 -%}
-        {%- endif -%}
-        {%- assign src = 'wc:' | append: parts[idx] -%}
-      {%- endif -%}
-
-      {%- capture url -%}{% include media-url.html src=src subpath=post.media_subpath %}{%- endcapture -%}
-      {%- assign url = url | strip -%}
-      {%- assign title = post.title | strip -%}
-      {%- assign alt = post.hero_alt | default: post.hero_caption | default: title -%}
-      {%- assign n = forloop.index | plus: 1 -%}
-      {%- capture style -%}
-        {%- if post.hero_position %}object-position: {{ post.hero_position }};{% endif -%}
-        {%- if post.hero_zoom %} transform: scale({{ post.hero_zoom }}); transform-origin: {{ post.hero_position | default: 'center' }};{% endif -%}
-      {%- endcapture -%}
-      {%- assign style = style | strip %}
-    <figure class="hero-slide" role="group" aria-roledescription="slide" aria-label="{{ n }} of {{ total }}">
-      <img
-           data-src="{{ url }}" alt="{{ alt | escape }}" width="1600" height="900" decoding="async"
-           {%- if style != '' %} style="{{ style | escape }}"{% endif %}>
-      <figcaption class="hero-caption">
+        {%- endcapture -%}
+      {%- else -%}
+        {%- assign post = essays[essay_i] -%}
+        {%- assign essay_i = essay_i | plus: 1 -%}
+        {%- capture url -%}{% include hero-essay-url.html post=post %}{%- endcapture -%}
+        {%- assign url = url | strip -%}
+        {%- assign title = post.title | strip -%}
+        {%- assign alt = post.hero_alt | default: post.hero_caption | default: title -%}
+        {%- assign position = post.hero_position -%}
+        {%- assign zoom = post.hero_zoom -%}
+        {%- capture caption -%}
         <a class="hero-caption-title" href="{{ post.url | relative_url }}">{{ title | escape }}</a>
         {%- if post.hero_caption or post.hero_credit %}
         <span class="hero-caption-detail">
@@ -91,7 +102,33 @@
           {%- if post.hero_caption and post.hero_credit %} · {% endif -%}
           {{- post.hero_credit | escape -}}
         </span>
-        {%- endif %}
+        {%- endif -%}
+        {%- endcapture -%}
+      {%- endif -%}
+
+      {%- capture style -%}
+        {%- if position %}object-position: {{ position }};{% endif -%}
+        {%- if zoom %} transform: scale({{ zoom }}); transform-origin: {{ position | default: 'center' }};{% endif -%}
+      {%- endcapture -%}
+      {%- assign style = style | strip -%}
+
+      {%- comment -%}
+        The first slide, whatever it is, loads with the page and shows without
+        the script; the rest wait in data-src for hero-slideshow.js.
+      {%- endcomment -%}
+      {%- if n == 1 %}
+    <figure class="hero-slide is-active" role="group" aria-roledescription="slide" aria-label="{{ n }} of {{ total }}">
+      <img
+           src="{{ url }}" alt="{{ alt | escape }}" width="1600" height="900" fetchpriority="high" decoding="async"
+           {%- if style != '' %} style="{{ style | escape }}"{% endif %}>
+      {%- else %}
+    <figure class="hero-slide" role="group" aria-roledescription="slide" aria-label="{{ n }} of {{ total }}">
+      <img
+           data-src="{{ url }}" alt="{{ alt | escape }}" width="1600" height="900" decoding="async"
+           {%- if style != '' %} style="{{ style | escape }}"{% endif %}>
+      {%- endif %}
+      <figcaption class="hero-caption">
+        {{ caption | strip }}
       </figcaption>
     </figure>
     {%- endfor %}
@@ -112,3 +149,5 @@
 </section>
 
 <script src="{{ '/assets/js/hero-slideshow.js' | relative_url }}" defer></script>
+
+{%- endif -%}

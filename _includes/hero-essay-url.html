@@ -1,0 +1,18 @@
+{%- comment -%}
+  Image URL for an essay's slide in hero-slideshow.html.
+  Usage: {% include hero-essay-url.html post=post %}
+
+  Essays often link the full-size original on upload.wikimedia.org. Hand
+  media-url.html the file name instead, so it asks for a 1280px thumbnail.
+{%- endcomment -%}
+{%- assign hero_src = include.post.hero_image | default: include.post.image.path | default: include.post.image | strip -%}
+{%- if hero_src contains 'upload.wikimedia.org' -%}
+  {%- assign hero_parts = hero_src | split: '?' | first | split: '/' -%}
+  {%- if hero_src contains '/thumb/' -%}
+    {%- assign hero_idx = hero_parts.size | minus: 2 -%}
+  {%- else -%}
+    {%- assign hero_idx = hero_parts.size | minus: 1 -%}
+  {%- endif -%}
+  {%- assign hero_src = 'wc:' | append: hero_parts[hero_idx] -%}
+{%- endif -%}
+{%- include media-url.html src=hero_src subpath=include.post.media_subpath -%}

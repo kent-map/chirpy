@@ -83,7 +83,13 @@ hero_order: 2                      # lower comes first; essays without one follo
 
 The slide links to the essay automatically.
 
-The map slide is not an essay, so it is defined once in the front matter of `index.html` under `hero_map` (image, caption, alt, credit, credit link) and always comes first.
+The map slide is not an essay, so it is defined once in the front matter of `index.html` under `hero_map` (image, caption, alt, credit, credit link, and optionally position and zoom).
+
+Update, 2026-12-21 (Ron): with the rebrand to Stories of Kent the site is moving away from maps, so the map may not stay first.
+`hero_map` is now optional and takes an `order` (its position among the slides; default 1, first).
+Leaving it out gives an essays-only slideshow.
+Whichever slide comes first loads with the page and is the still shown without scripting; if its image is remote (for example on Wikimedia Commons), the page adds a `preconnect` hint to that host.
+Choosing the opening image belongs with the rest of the rebrand. If an essay image opens the slideshow, consider storing a copy in the repository, as the map is, so the first image does not depend on another site.
 
 ### No title text on the image (my call)
 
